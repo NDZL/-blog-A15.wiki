@@ -16,3 +16,10 @@ STAGENOW ACCESS MANAGER
 
 <img width="394" height="582" alt="image" src="https://github.com/user-attachments/assets/3586ddf3-f436-42a0-8ebb-49b28b979cbf" />
 
+
+NDZL CERT EXTRACTOR
+
+https://cxnt48.com/apksig
+
+
+OR USE EMDK
