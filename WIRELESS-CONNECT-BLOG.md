@@ -8,3 +8,7 @@ success
 
 <img width="233" height="130" alt="image" src="https://github.com/user-attachments/assets/8e96190f-ad7b-4d29-af24-7f465b76063c" />
 
+ADMIN APP INPUT FOR THE RECORDS
+
+<img width="387" height="379" alt="image" src="https://github.com/user-attachments/assets/46e2f207-06a3-4a24-aa75-57f10a480c60" />
+
