@@ -4,14 +4,14 @@
 
 ---
 
-### Group 1: Foundational App Compatibility & Build Updates
+### Foundational App Compatibility & Build Updates
 
 *   Minimum Target SDK Version Enforcement
 *   16 KB Page Size Support
 
 ---
 
-### Group 2: Next-Generation Security & Privacy Controls
+### Next-Generation Security & Privacy Controls
 
 *   Private Space
 *   Enhanced Intent Security
@@ -23,7 +23,7 @@
 
 ---
 
-### Group 3: Enhancing User Experience & Multitasking
+### Enhancing User Experience & Multitasking
 
 *   Partial Screen Sharing
 *   Prominent Media Projection Indicator
@@ -32,7 +32,7 @@
 
 ---
 
-### Group 4: Optimizing Performance & Background Behavior
+### Optimizing Performance & Background Behavior
 
 *   Foreground Service Restrictions at Boot
 *   Automatic Halt of Media Projection
