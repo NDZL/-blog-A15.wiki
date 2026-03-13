@@ -1,7 +1,5 @@
 # Android 15: A Blueprint for the Modern Enterprise
 
-# Agenda: Key Android 15 Topics for Enterprise Developers
-
 ---
 
 ### Foundational App Compatibility & Build Updates
