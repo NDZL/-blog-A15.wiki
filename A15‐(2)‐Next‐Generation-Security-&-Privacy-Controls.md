@@ -1,6 +1,6 @@
 ## [next-generation-security--privacy-controls](#next-generation-security--privacy-controls)
 
-### PRIVATE SPACE
+### Private Space
 
 Private Space cannot be created inside the Work Profile. It is a feature that lives under the personal (primary) profile only. This is confirmed by both the [AOSP Private Space documentation](https://support.google.com/work/android/answer/15534296?hl=en#zippy=%2Cwhat-management-sets-can-this-feature-be-used-for) and the [Android 15 Enterprise FAQs](https://support.google.com/work/android/answer/15534296?hl=en).
 
