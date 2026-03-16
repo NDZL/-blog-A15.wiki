@@ -88,3 +88,35 @@ Android 15 is raising the bar for network security by restricting the use of out
 To prepare, developers should audit their backend infrastructure to ensure all services support TLS 1.2 or 1.3. This transition not only hardens your app’s security posture but also contributes to a more secure and reliable enterprise ecosystem. It’s a proactive step toward maintaining the highest standards of data integrity for your users.
 
 An implementation example [is found here](https://developer.android.com/about/versions/15/features#screen-recording-detection).
+
+---
+
+I searched official Android documentation and recent coverage and preserved the web-sourced summary exactly below.
+
+Yes, Android 15 introduces a deeper integration of biometric authentication into the Credential Manager (using `androidx.credentials`), enabling a true "single-step" sign-in flow—especially with passkeys. Here’s a breakdown, referencing the official Android documentation and recent developer communications about Android 15:
+
+---
+
+### Key Improvements in Android 15 Credential Manager
+
+#### Automatic Biometric Prompt in the Bottom Sheet
+- **Android 15 allows the biometric prompt to appear directly within the Credential Manager bottom sheet** as part of credential (especially passkey) selection. This means users only tap once: selecting their account triggers biometric authentication within the flow, **removing the need for your app to separately invoke** `BiometricPrompt` for passkey authentication[[1]](https://developer.android.com/identity/sign-in/single-tap-biometric)[[2]](https://www.corbado.com/blog/android-15-passkeys-single-tap-autofill-fallback-ui)[[3]](https://mobileidworld.com/google-beefs-up-biomeric-security-streamlines-passkeys-with-android-15/).
+- The **single-tap sign-in** is especially prominent for passkeys. The API displays the credential details and immediately presents a biometric confirmation for the selected item, streamlining the experience (face/fingerprint/PIN)[[1]](https://developer.android.com/identity/sign-in/single-tap-biometric)[[2]](https://www.corbado.com/blog/android-15-passkeys-single-tap-autofill-fallback-ui)[[3]](https://mobileidworld.com/google-beefs-up-biomeric-security-streamlines-passkeys-with-android-15/).
+- **Fallbacks:** If the device is set up to require stronger device credentials (PIN/pattern), or if biometrics aren’t available/allowed, the flow automatically falls back to the standard Credential Manager authentication method. In these cases, the separate biometric prompt won’t appear in the bottom sheet, and Credential Manager handles fallbacks gracefully for you[[1]](https://developer.android.com/identity/sign-in/single-tap-biometric)[[2]](https://www.corbado.com/blog/android-15-passkeys-single-tap-autofill-fallback-ui).
+
+#### Developer Responsibilities
+- **Developers no longer need to call `BiometricPrompt` explicitly** for passkey-based authentication when using Credential Manager—the system will handle biometric confirmation automatically when appropriate. For passwords or other flows, traditional handling may still apply.
+- You should **ensure you’re using the latest `androidx.credentials` Jetpack library** in your app. Passkeys, passwords, and federated identity can all be managed in a unified, consistent experience for users via the Credential Manager bottom sheet[[4]](https://developers.google.com/identity/android-credential-manager)[[5]](https://www.novumlogic.com/blog/using-androids-new-credential-manager-api).
+- When using passkeys:
+  - Provide the relevant `BiometricPromptData` when constructing credential requests.
+  - Explicitly set the `allowedAuthenticators` property if you have specific requirements; otherwise, a default is used.
+  - The system manages fallbacks and account picker UI.
+- **Passkey and password autofill:** If the user bypasses the passkey prompt or if single-tap is not available, Android 15 introduces improved autofill and fallback UI options.
+
+#### Documentation References
+- [Official Android Developer Docs on Single-Tap Passkey Flow](https://developer.android.com/identity/sign-in/single-tap-biometric)** (Describes configuring single-tap in Credential Manager, use of `BiometricPromptData`, handling of fallbacks, and developer requirements)[[1]](https://developer.android.com/identity/sign-in/single-tap-biometric).
+- [Credential Manager API Overview](https://developer.android.com/training/sign-in/credential-manager)** (Describes unified authentication with `androidx.credentials`, passkey/password/federated management, and requirements)[[4]](https://developers.google.com/identity/android-credential-manager).
+- [Passkeys and Single-Tap Sign-In in Android 15](https://passkeys.dev/blog/android-15-single-tap-ui/)** (Summarizes the new biometric and autofill flows, and impact for developers and users)[[2]](https://www.corbado.com/blog/android-15-passkeys-single-tap-autofill-fallback-ui).
+
+---
+
