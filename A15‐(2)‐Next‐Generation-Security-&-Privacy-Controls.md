@@ -65,4 +65,20 @@ override fun onCreate() {
 
 By enabling this check in your debug builds ahead of your API 35 migration, you can identify and fix any legacy `Intent` patterns before they become runtime failures — ensuring a smooth transition to Android 15 and a more secure, robust application for your users.
 
+---
 
+### Protecting Your App's Foreground: Background Launch Restrictions in Android 15
+
+Since Android 12, the platform has been progressively restricting background apps from unexpectedly jumping into the foreground. Android 15 continues this work, closing loopholes that could be exploited to hijack the user experience or elevate privileges.
+
+#### Tighter Control Over `PendingIntent`-Based Privilege Transfer
+
+In Android 14, I covered `setPendingIntentBackgroundActivityStartMode()`, which gave `PendingIntent` *creators* explicit control over whether a receiving app could use that intent to launch a background activity. Android 15 tightens this further from the *sender's* side: an app can no longer automatically transfer its background launch privileges through a `PendingIntent` unless that transfer is explicitly authorized — closing a loophole where a background app could ride the privilege coattails of another app with a visible window.
+
+#### No More "Visible Window" Loophole
+
+Previously, an app with any visible UI element — such as a system alert window or overlay — could exploit that presence to qualify for background activity launches. Android 15 closes this: a visible window alone is no longer sufficient to grant background launch rights. Foreground transitions must now be explicitly authorized.
+
+---
+
+If your app uses `PendingIntent` to coordinate with other apps — a common pattern in the Zebra ecosystem for scan-triggered workflows — audit your use of `setPendingIntentBackgroundActivityStartMode()` and ensure you are explicitly declaring the intended behavior rather than relying on implicit defaults.
