@@ -87,3 +87,4 @@ Android 15 is raising the bar for network security by restricting the use of out
 
 To prepare, developers should audit their backend infrastructure to ensure all services support TLS 1.2 or 1.3. This transition not only hardens your app’s security posture but also contributes to a more secure and reliable enterprise ecosystem. It’s a proactive step toward maintaining the highest standards of data integrity for your users.
 
+An implementation example [is found here](https://developer.android.com/about/versions/15/features#screen-recording-detection).
