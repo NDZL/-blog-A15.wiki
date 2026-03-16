@@ -81,4 +81,3 @@ Previously, an app with any visible UI element — such as a system alert window
 
 ---
 
-If your app uses `PendingIntent` to coordinate with other apps — a common pattern in the Zebra ecosystem for scan-triggered workflows — audit your use of `setPendingIntentBackgroundActivityStartMode()` and ensure you are explicitly declaring the intended behavior rather than relying on implicit defaults.
