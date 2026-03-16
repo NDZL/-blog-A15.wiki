@@ -15,3 +15,6 @@ This is for sure true for BYOD-enrolled devices. However, for COPE mode enrolled
 - Admins can remove/delete an existing Private Space on managed devices [doc-3](https://www.applivery.com/docs/mobile-device-management/android-mdm/configurations/private-spaces-on-android-devices/).
 
 So Private Space is not entirely beyond IT's reach on all device types—only on BYOD devices is it fully user-controlled.
+
+For devices lacking a personal profile, so _fully managed_ by an organization, Private Space is not available at all.
+
