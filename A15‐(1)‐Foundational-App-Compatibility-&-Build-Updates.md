@@ -44,10 +44,10 @@ While this may sound like a low-level change, it's a forward-looking move that u
 
 Migrating to 16 KB support isn't just about compatibility; it's about performance. Devices configured with 16 KB pages see impressive system-wide improvements that your app can inherit simply by being compliant. Initial testing has shown:
 
-*   **Faster App Launches:** Especially under memory pressure, app launch times are, on average, **3.16%** lower, with some apps seeing improvements of up to **30%**.
-*   **Reduced Power Consumption:** App launches draw **4.56%** less power on average, contributing to better battery life.
-*   **Quicker Camera Start-up:** Camera launch is **4.48%** faster on hot starts and **6.60%** faster on cold starts.
-*   **Faster System Boot:** Device boot times improve by approximately **8%**, shaving roughly 950 milliseconds off the boot sequence.
+*   **Faster App Launches:** Apps start roughly **3–5% faster** on average, with some seeing gains of up to **30%** under heavy memory pressure.
+*   **Reduced Power Consumption:** App launches draw about **4–5% less power**, contributing to better battery life.
+*   **Quicker Camera Start-up:** Camera launches are around **5–7% faster**, both from cold and hot starts.
+*   **Faster System Boot:** Devices boot approximately **8% faster**, saving close to **one full second** on startup.
 
 By rebuilding your app now, you ensure it can leverage these gains and offer a snappier experience on the latest devices.
 
