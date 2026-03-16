@@ -117,3 +117,21 @@ Refer to [this developers' page](https://developer.android.com/identity/sign-in/
 
 ---
 
+Of course, Nik. Here is a summary of the **Expanded IntentFilter capabilities** for your blog, focusing on how this precision improves enterprise app stability.
+
+---
+
+### **Precision Deep Linking: Enhanced Intent Resolution**
+
+Deep linking is a core component of modern enterprise workflows, but until now, `IntentFilters` were relatively blunt instruments. Android 15 introduces **`UriRelativeFilterGroup`**, a sophisticated way to define granular matching rules for your application’s entry points, significantly improving device reliability.
+
+#### **Granular Control: Queries and Fragments**
+For developers, this means much higher precision. You can now filter intents based on **URL query parameters** and **fragments**. This ensures that complex enterprise URLs—which often contain regional data, session flags, or specific deep-link targets—are handled with surgical accuracy.
+
+#### **The Power of Exclusion**
+Perhaps the most impactful addition for enterprise stability is the ability to define **blocking or exclusion rules** using the `android:allow="false"` attribute. This allows you to explicitly prevent your app from launching for specific URL patterns, reducing "intent noise" and preventing unintended app behavior that could lead to crashes or security gaps.
+
+#### **Implementation in AndroidManifest**
+These rules are defined directly in your manifest, allowing for clear, declarative configuration of your app's entry points. Refer to [this documentation link](https://developer.android.com/about/versions/15/features#expanded-intentfilter) to see an example of the Manifest syntax.
+
+By ensuring your app only responds to exactly the right triggers, you minimize user friction and bolster the overall reliability of your enterprise solutions.
