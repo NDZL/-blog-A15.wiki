@@ -18,55 +18,6 @@ So Private Space is not entirely beyond IT's reach on all device types—only on
 
 For devices lacking a personal profile, so _fully managed_ by an organization, Private Space is not available at all.
 
-
----
-
-
-I'll check the accuracy of this section against the Android 15 documentation in `GOOGLE-A15FEATURES.txt` and the broader context of my previous posts.Good catch, Nik — let me review the paragraph carefully against what I know from the A14 blog, the `GOOGLE-A15FEATURES.txt`, and the `NDZL-A14migration.txt` context. Here is my detailed review with corrections and rationale:
-
----
-
-## Review of the "Safer Intents" Section
-
-### ✅ What's Correct
-
-- The two core rules are accurately described: exact component matching and the requirement for an action to match any intent-filter.
-- The general framing and developer-facing tone is consistent with the A14 blog style.
-- The `if (BuildConfig.DEBUG)` guard is good practice and correct.
-- `penaltyLog()` is the right penalty to suggest for initial diagnostics.
-
----
-
-### ❌ Issues Found — Corrections Required
-
-#### 1. `StrictMode.detectUnsafeIntentLaunch()` is a `VmPolicy` flag — but it should be on `ThreadPolicy` or clarified
-
-`detectUnsafeIntentLaunch()` was introduced in **API level 31 (Android 12)** and it belongs to `StrictMode.VmPolicy`, which is what the code shows — so the code is structurally correct. However, the **prose says**:
-
-> *"By enabling a new `VmPolicy` flag..."*
-
-This is accurate for the API, but the explanation earlier says:
-
-> *"We most commonly use it to detect accidental disk or network access on the main thread"*
-
-Disk/network-on-main-thread detection belongs to **`ThreadPolicy`**, not `VmPolicy`. `VmPolicy` is for process-wide violations (e.g., leaked closables, cleartext traffic). Mixing the two in the same paragraph without distinguishing them is **technically misleading**. A reader might assume `detectUnsafeIntentLaunch()` is a new addition in Android 15, when in fact it was introduced in Android 12. The correction needed is to either separate the two policies clearly, or not conflate thread-based violations with VM-based ones.
-
-#### 2. `detectUnsafeIntentLaunch()` is **NOT new to Android 15**
-
-The section says:
-
-> *"Android 15 extends this invaluable tool to `Intents`. By enabling a **new** `VmPolicy` flag..."*
-
-This is **incorrect**. `detectUnsafeIntentLaunch()` was introduced in **Android 12 (API 31)**, not Android 15. What Android 15 adds is the **behavioral enforcement** (the rules become mandatory for apps targeting API 35+). The `StrictMode` flag helps you *find violations ahead of time*, but it is not new. This needs to be corrected to avoid misleading developers.
-
-#### 3. The ANR reference is slightly off-topic and could be cut
-
-The ANR reference is accurate in general Android context, but it relates to `ThreadPolicy` (main thread I/O), not `VmPolicy`. Since `detectUnsafeIntentLaunch()` is a `VmPolicy` concern, this parenthetical is tangential and potentially confusing. I'd recommend trimming it.
-
-#### 4. The code snippet calls `super.onCreate()` — minor style note
-
-In `Application.onCreate()`, calling `super.onCreate()` is correct, but it's worth noting the placement: `StrictMode` should ideally be set **before** any other initialization to catch violations from the earliest possible point. The code is fine as-is but could add a comment to that effect.
-
 ---
 
 ### Hardening Your App's Communication: A Guide to Safer Intents in Android 15
