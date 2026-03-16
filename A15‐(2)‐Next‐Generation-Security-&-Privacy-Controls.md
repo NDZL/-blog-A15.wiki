@@ -69,7 +69,7 @@ By enabling this check in your debug builds ahead of your API 35 migration, you 
 
 ### Protecting Your App's Foreground: Background Launch Restrictions in Android 15
 
-Since Android 12, the platform has been progressively restricting background apps from unexpectedly jumping into the foreground. Android 15 continues this work, closing loopholes that could be exploited to hijack the user experience or elevate privileges.
+The Android platform has been progressively restricting background apps from unexpectedly jumping into the foreground. Android 15 continues this work, closing loopholes that could be exploited to hijack the user experience or elevate privileges.
 
 #### Tighter Control Over `PendingIntent`-Based Privilege Transfer
 
