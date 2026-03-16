@@ -117,10 +117,6 @@ Refer to [this developers' page](https://developer.android.com/identity/sign-in/
 
 ---
 
-Of course, Nik. Here is a summary of the **Expanded IntentFilter capabilities** for your blog, focusing on how this precision improves enterprise app stability.
-
----
-
 ### **Precision Deep Linking: Enhanced Intent Resolution**
 
 Deep linking is a core component of modern enterprise workflows, but until now, `IntentFilters` were relatively blunt instruments. Android 15 introduces **`UriRelativeFilterGroup`**, a sophisticated way to define granular matching rules for your application’s entry points, significantly improving device reliability.
