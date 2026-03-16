@@ -113,5 +113,7 @@ Yes, Android 15 introduces a deeper integration of biometric authentication into
   - The system manages fallbacks and account picker UI.
 - **Passkey and password autofill:** If the user bypasses the passkey prompt or if single-tap is not available, Android 15 introduces improved autofill and fallback UI options.
 
+Refer to [this developers' page](https://developer.android.com/identity/sign-in/single-tap-biometric) for a full coverage of this new feature.
+
 ---
 
