@@ -57,7 +57,7 @@ Android Studio prompts you about this new requirement. You can see a baloon like
   
 <img width="912" height="108" alt="image" src="https://github.com/user-attachments/assets/133123cc-31d0-4d9c-98a5-ffe75b7424ca" />
 
-(example taken from the usage of an old version of the Zebra AI DataCapure SDK. Such a behavior has now been fixed and the baloon no longer appears.)
+(example taken from the usage of an old version of the Zebra AI DataCapture SDK. Such a behavior has now been fixed and the baloon no longer appears.)
 
 #### The Official Google Play Mandate: Where We Stand Today
 
