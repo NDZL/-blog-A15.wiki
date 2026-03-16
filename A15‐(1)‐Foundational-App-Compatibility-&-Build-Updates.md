@@ -38,7 +38,7 @@ This command provides a necessary escape hatch for development and debugging pur
 
 As device manufacturers push the boundaries with more powerful hardware, the Android platform is evolving to take full advantage of it. With Android 15, we're seeing a significant architectural enhancement: support for 16 KB memory page sizes.
 
-While this may sound like a low-level change, it's a forward-looking move that unlocks tangible performance benefits and ensures your application is ready for the next generation of high-memory devices. For developers, this isn't just a maintenance task; it's a mandatory step to guarantee future compatibility on Google Play and an opportunity to deliver a faster, more efficient user experience.
+While this may sound like a low-level change, it's a forward-looking move that unlocks tangible performance benefits and ensures your application is ready for the next generation of high-memory devices. For developers, this isn't just a maintenance task; it's a mandatory step to guarantee compatibility on Google Play and an opportunity to deliver a faster, more efficient user experience.
 
 #### What's in It for You? The Performance Gains
 
@@ -49,22 +49,22 @@ Migrating to 16 KB support isn't just about compatibility; it's about performanc
 *   **Quicker Camera Start-up:** Camera launch is **4.48%** faster on hot starts and **6.60%** faster on cold starts.
 *   **Faster System Boot:** Device boot times improve by approximately **8%**, shaving roughly 950 milliseconds off the boot sequence.
 
-By rebuilding your app now, you ensure it can leverage these gains and offer a snappier experience on upcoming devices.
+By rebuilding your app now, you ensure it can leverage these gains and offer a snappier experience on the latest devices.
 
-#### The Official Google Play Mandate: A Clear Timeline
+#### The Official Google Play Mandate: Where We Stand Today
 
-This isn't just about unlocking future performance; Google has announced a **formal compatibility requirement** with a clear deadline.
+Google has enforced a **formal compatibility requirement** for 16 KB page sizes, and the primary deadline has already passed. Here is the full timeline:
 
-The goal is simple: ensure that every app on the Play Store provides a seamless, high-performance experience on the next generation of Android devices. Here is the official schedule you need to add to your development roadmap:
-
-| Deadline | Requirement | Who is Affected? |
+| Deadline | Requirement | Status |
 | :--- | :--- | :--- |
-| **November 1, 2025** | All **new apps and app updates** must be 16 KB compatible. | All apps and games targeting Android 15+ (API 35) on Google Play. |
-| **May 31, 2026** | Hard deadline for developers who requested an **extension** through the Play Console. | Developers who need extra time due to complex native dependencies. |
+| **November 1, 2025** | All **new apps and app updates** targeting Android 15+ (API 35) must be 16 KB compatible. | ✅ **Already in effect.** Non-compliant apps are no longer distributed to 16 KB devices. |
+| **May 31, 2026** | Hard deadline for developers who requested an **extension** through the Play Console. | ⏳ **Approaching.** Roughly 2.5 months remain. |
 
-Starting now, you will begin to see **warnings in your Google Play Console** if you upload a non-compliant app bundle. After the deadline passes, non-compliant apps **will no longer be distributed to devices configured with 16 KB page sizes**, effectively cutting your app off from the next generation of Android hardware.
+Since November 1, 2025, the Google Play Console has been **actively blocking non-compliant app bundles** from being distributed to devices configured with 16 KB page sizes. If you upload a non-compliant build today, it will be rejected for those devices. If you previously requested an extension, you have until **May 31, 2026** to submit a compliant build — after that date, no further exceptions will be granted.
 
-> **Note:** Some developers may have received earlier notifications referencing an August 2025 deadline. Google has officially clarified that these were sent in error. The enforced date is **November 1, 2025**.
+> **Note:** Some developers may have received earlier notifications referencing an August 2025 deadline. Google officially clarified that these were sent in error. The enforced date was **November 1, 2025**.
+
+**If your app is not yet compliant, the time to act is now.** The final extension window closes on May 31, 2026, and any app that remains non-compliant after that date will be unable to publish updates for 16 KB devices under any circumstances.
 
 #### Who Needs to Act?
 
@@ -80,7 +80,7 @@ If you're unsure, you can use Android Studio's **APK Analyzer** to inspect your 
 Getting your app ready is a straightforward process:
 1.  **Check for Impact:** Use the APK Analyzer or the Play Console's App Bundle Explorer to see if your app or its dependencies include native code.
 2.  **Rebuild Your App:** Update your toolchains (NDK r28+, AGP 8.5.1+) and recompile your app to ensure correct ELF segment alignment for 16 KB pages. Remove any hardcoded 4 KB page size constants in your native code.
-3.  **Test Thoroughly:** Use the new Android 15 Emulator system images configured for a 16 KB page size to validate that your app runs flawlessly before the deadline.
-4.  **Request an Extension if Needed:** If third-party dependencies are blocking your migration, you can request an extension through the Play Console, granting you until May 31, 2026 to comply.
+3.  **Test Thoroughly:** Use the Android 15 Emulator system images configured for a 16 KB page size to validate that your app runs flawlessly.
+4.  **Act Before May 31, 2026:** If you are operating under an extension, this is your absolute final deadline. Plan your release cycle accordingly to avoid being locked out of updates for 16 KB devices.
 
 ---
