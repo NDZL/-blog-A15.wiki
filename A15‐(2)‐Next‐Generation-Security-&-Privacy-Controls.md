@@ -91,12 +91,6 @@ An implementation example [is found here](https://developer.android.com/about/ve
 
 ---
 
-I searched official Android documentation and recent coverage and preserved the web-sourced summary exactly below.
-
-Yes, Android 15 introduces a deeper integration of biometric authentication into the Credential Manager (using `androidx.credentials`), enabling a true "single-step" sign-in flow—especially with passkeys. Here’s a breakdown, referencing the official Android documentation and recent developer communications about Android 15:
-
----
-
 ### Key Improvements in Android 15 Credential Manager
 
 #### Automatic Biometric Prompt in the Bottom Sheet
