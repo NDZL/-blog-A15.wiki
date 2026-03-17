@@ -96,7 +96,7 @@ Getting your app ready is a straightforward process:
 
 ---
 
-#### Action Items Recap for Foundational App Compatibility & Build Updates
+### Action Items Recap for Foundational App Compatibility & Build Updates
 - Audit your current targetSdkVersion and catalog every behavioral change between your current target and SDK 35
 - Inventory all APKs in your enterprise app catalog and check targetSdkVersion — anything below 24 needs immediate remediation
 - Test on Android 15 Zebra BSP (when available) before bumping targetSdkVersion — run with targetSdkVersion 34 on Android 15 first to identify platform-level changes, then bump to 35 to identify target-gated changes
