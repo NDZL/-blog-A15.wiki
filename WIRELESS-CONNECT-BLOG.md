@@ -1,7 +1,6 @@
 
 IMAGE WITH CALLER NOT AUTHORIZED AFTER BINDING THE SERVICE
 
-<img width="373" height="212" alt="image" src="https://github.com/user-attachments/assets/0f9136ff-e089-498a-9e25-a8f28dc0b0f7" />
 
 
 success
@@ -54,6 +53,11 @@ When operating with Stagenow, arrange a profile like this
 - The Service Identifier must be `delegation-zebra-wirelessconnect-api-access-configuration-service`
 - The Caller Package Name is your applicationID (from the build.gradle file)
 - The Signature can be generated via the [Zebra SigTool](https://techdocs.zebra.com/sigtools/) or you can try [my online service](https://cxnt48.com/apksig)
+- Generate the staging barcode or similar setting through OEMConfig and apply it.
+
+If you fail the above steps, a later attempt to bind the service results in a error message like this
+
+<img width="373" height="212" alt="image" src="https://github.com/user-attachments/assets/0f9136ff-e089-498a-9e25-a8f28dc0b0f7" />
 
 
 #### Key Code Snippet:
