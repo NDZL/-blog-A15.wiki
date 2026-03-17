@@ -29,7 +29,15 @@ Hey developers! If you're working with Zebra's ZEC500 – that sleek desktop dev
 
 ## What is the ZEC500?
 
-Before diving in, a quick refresher: The ZEC500 is Zebra's extended connectivity desktop device. It wirelessly projects your mobile device's screen to a larger external display, perfect for retail, logistics, or any scenario needing hands-free interaction. Pairing and configuring connections is crucial, and Zebra's SDK makes it straightforward via Android services.
+Before diving in, a quick refresher: The ZEC500 is Zebra's extended connectivity desktop device. It wirelessly projects your mobile device's screen to a larger external display, perfect for retail, logistics, or any scenario needing hands-free interaction. Pairing and configuring connections is crucial, and Zebra's SDK makes it straightforward via Android services. Find more about ZEC500 [here](https://www.zebra.com/us/en/products/interactive-kiosks/zec500-series.html).
+
+## What is the Pairing app and why should I configure it?
+
+Similar to the wired Workstation Connect, the Wireless version also requires an app to establish the connection between a Zebra mobile device and the ZEC500. Such an app [is found here](https://www.zebra.com/us/en/support-downloads/software/mobile-computer-software/wireless-workstation-connect.html?downloadId=a773e381-08bd-4062-9265-ceedaaca50e8). At the time of writing this piece (March 2026), version 2.0 is available.
+
+<img width="1035" height="317" alt="image" src="https://github.com/user-attachments/assets/0b0b8cba-3993-4f7e-b085-90eb420d44f6" />
+
+
 
 ## The pairingapp-config Module: Your Configuration Hub
 
@@ -86,7 +94,7 @@ This is ideal for runtime config without file system access.
 
 ### 2. SSM-Based Secure File Transfer API (PairingAppSSMActivity)
 
-For secure, file-based config, leverage Zebra's Secure Storage Manager (SSM). This copies JSON files to external storage and pushes them securely to Workstation Connect.
+For secure, file-based config, leverage Zebra's Secure Storage Manager (SSM). This copies JSON files to external storage and pushes them securely to Wireless Workstation Connect Pairing app.
 
 #### How It Works:
 - **Copy Assets**: Move JSON files from assets to external storage.
