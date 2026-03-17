@@ -1,28 +1,3 @@
-
-IMAGE WITH CALLER NOT AUTHORIZED AFTER BINDING THE SERVICE
-
-
-
-success
-
-
-
-ADMIN APP INPUT FOR THE RECORDS
-
-<img width="387" height="379" alt="image" src="https://github.com/user-attachments/assets/46e2f207-06a3-4a24-aa75-57f10a480c60" />
-
-
-STAGENOW ACCESS MANAGER
-
-
-NDZL CERT EXTRACTOR
-
-
-
-
-OR USE EMDK
-
-
 # Mastering Zebra ZEC500 APIs for Seamless Device Pairing App Configuration
 
 Hey developers! If you're working with Zebra's ZEC500 – that sleek desktop device that lets mobile screens project onto bigger displays – you're in for a treat. The `pairingapp-config` module in the [ZEC500 Developer User Guide Sample App](https://github.com/ZebraDevs/ZEC500-DEV-UG-SampleApp) is packed with APIs to handle pairing and configuration like a pro. Let's break down the key APIs, how they work, and why they're game-changers for enterprise apps.
