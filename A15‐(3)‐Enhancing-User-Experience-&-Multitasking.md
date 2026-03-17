@@ -61,12 +61,12 @@ In Android 15, edge-to-edge layouts are no longer optional—they are enforced b
 #### **Impact on Existing Apps**
 
 **If you are already edge-to-edge:**
-You are mostly safe. However, verify your splash screens. If you use `SHORT_EDGES` or `NEVER` for display cutouts, your app might crash on launch. Update your core splashscreen dependency or adjust your window attributes.
+You are mostly safe. However, verify your splash screens. If you use `NEVER` for display cutouts, your app might crash on launch. Update your core splashscreen dependency or adjust your window attributes.
 
 **If you are NOT edge-to-edge (Most Apps):**
 You must take action, or your top and bottom UI elements (like FABs or lists) will be hidden behind system bars.
 *   **Material 3 (Compose):** You are mostly covered; components like `TopAppBar` handle insets automatically.
-*   **Material 2 (Compose):** You must manually apply insets using new parameters in version 1.6.0+.
+*   **Material 2 (Compose):** Material 2 (Compose): You must manually apply insets, typically using WindowInsets from androidx.compose.foundation.layout or the Accompanist insets library.
 *   **Views:** Standard Material Views generally handle insets, but custom layouts, `RecyclerViews`, and `BottomSheets` require manual padding adjustments using `ViewCompat.setOnApplyWindowInsetsListener`.
 
 Testing on an Android 15 emulator is critical to identify and fix these visual regressions before release.
