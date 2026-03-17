@@ -47,6 +47,7 @@ This Android library module wraps pairing logic into reusable components. It's s
 For direct service interaction, use the AIDL (Android Interface Definition Language) approach. This binds to Zebra's Value Add (ZVA) service, loads JSON configs from assets, and applies them.
 
 #### How It Works:
+- **Allow you applicationID to use the AIDL interface**: ask an Administrator to generate a Stagenow or OEMConfig configuration to properly enable your app to call the required service (details below)
 - **Bind to Service**: On activity start, bind to `com.zebra.wirelessconnect.DeviceManagementService` via AIDL.
 - **Load Config**: Pull JSON from assets (e.g., `wwsc_sample_config.json`).
 - **Apply Changes**: Call `processZVARequest(jsonData)` on the bound service.
@@ -147,7 +148,7 @@ Modify these to fit your app's needs!
 
 ## Why These APIs Rock
 
-Whether projecting screens in retail kiosks or configuring logistics workflows, these tools ensure reliable, secure pairing. No more manual configs – automate and scale!
+Whether projecting screens in retail kiosks or configuring logistics workflows, these tools ensure reliable, secure configuration of the Pairing app. No more manual configs – automate and scale!
 
 Dive into the [repo](https://github.com/ZebraDevs/ZEC500-DEV-UG-SampleApp) for full code. Happy projecting!
 
