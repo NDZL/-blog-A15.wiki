@@ -1,5 +1,8 @@
 ## Foundational App Compatibility & Build Updates
 
+
+This section covers the most critical, non-negotiable changes that will require immediate attention from developers to ensure their applications can be installed and run correctly on Android 15 devices.
+
 ### Bolstering Enterprise Security: Target SDK Version Bumped to 24
 
 In the enterprise world, stability and security are paramount. Every update should strengthen the device ecosystem against threats and ensure predictable app behavior. With Android 15, we're seeing another significant step in this direction as the minimum installable `targetSdkVersion` is increased from 23 to 24.
