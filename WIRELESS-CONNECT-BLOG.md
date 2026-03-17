@@ -5,7 +5,7 @@ IMAGE WITH CALLER NOT AUTHORIZED AFTER BINDING THE SERVICE
 
 success
 
-<img width="233" height="130" alt="image" src="https://github.com/user-attachments/assets/8e96190f-ad7b-4d29-af24-7f465b76063c" />
+
 
 ADMIN APP INPUT FOR THE RECORDS
 
@@ -71,6 +71,12 @@ bindService(intent, this, BIND_AUTO_CREATE);
 String jsonData = loadJSONFromAsset("wwsc_sample_config.json");
 String response = iServiceBinder.processZVARequest(jsonData);
 ```
+
+If everything was configured the right way, a successful service binding returns
+
+<img width="233" height="130" alt="image" src="https://github.com/user-attachments/assets/8e96190f-ad7b-4d29-af24-7f465b76063c" />
+
+At that point the AIDL method `processZVARequest` can be invoked passing the configuration JSON files.
 
 #### Use Cases:
 - Status icon toggles (enable/disable settings UI).
