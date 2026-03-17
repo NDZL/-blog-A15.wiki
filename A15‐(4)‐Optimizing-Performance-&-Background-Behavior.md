@@ -32,3 +32,24 @@ For developers, this is a welcome, system-level reliability feature that enhance
 
 ---
 
+### **Efficiently Handling Heavy Lifting: The `mediaProcessing` Foreground Service**
+
+Enterprise applications often need to perform resource-intensive operations on large files, such as transcoding a training video or converting a large dataset. Performing this work efficiently without draining the battery is critical for device stability. Android 15 introduces the new **`mediaProcessing`** foreground service (FGS) type, a specialized tool designed specifically for these long-running tasks.
+
+#### **A Dedicated Tool for a Specific Job**
+The `mediaProcessing` FGS gives the Android system better visibility into your app's workload, allowing it to manage resources more intelligently. This is your go-to solution for operations that need to continue even when the user navigates away from your app.
+
+#### **Understanding the Rules**
+To ensure fair resource usage, this new FGS comes with clear boundaries:
+*   **6-Hour Time Limit:** Your app’s `mediaProcessing` services have a cumulative runtime of 6 hours within any 24-hour period.
+*   **User Interaction Resets the Clock:** Critically, if a user brings your app to the foreground, this 6-hour timer is completely reset, giving you a fresh window for background work.
+*   **Graceful Timeouts:** When the time limit is reached, the system will call the new `Service.onTimeout()` method. Your service then has a few seconds to call `stopSelf()` to shut down gracefully. Failure to do so will result in a system-forced exception.
+
+For tasks that are deferrable and don't require immediate execution, `WorkManager` remains the recommended API.
+
+#### **Proactive Testing**
+You can test this behavior today, even if your app doesn't target Android 15. Use the following ADB command to enable the timeouts on a test device and ensure your app handles them correctly:
+`adb shell am compat enable FGS_INTRODUCE_TIME_LIMITS <your-package-name>`
+
+By using the right tool for the job, you can ensure your heavy processing tasks are completed reliably without compromising the overall performance and battery life of the enterprise device.
+
