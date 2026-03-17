@@ -33,3 +33,6 @@
 *   [Foreground Service Restrictions at Boot](#foreground-service-restrictions-at-boot)
 *   [Automatic Halt of Media Projection](#automatic-halt-of-media-projection)
 *   [New `mediaProcessing` Foreground Service](#new-mediaprocessing-foreground-service)
+
+### Testing Strategy and Migration Timeline
+
