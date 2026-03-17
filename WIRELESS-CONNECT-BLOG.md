@@ -15,12 +15,6 @@ ADMIN APP INPUT FOR THE RECORDS
 
 STAGENOW ACCESS MANAGER
 
-DELEGATION SCOPE  AS THE SERVICE NAME
-
-delegation-zebra-wirelessconnect-api-access-configuration-service
-
-<img width="394" height="582" alt="image" src="https://github.com/user-attachments/assets/3586ddf3-f436-42a0-8ebb-49b28b979cbf" />
-
 
 NDZL CERT EXTRACTOR
 
@@ -51,6 +45,14 @@ For direct service interaction, use the AIDL (Android Interface Definition Langu
 - **Bind to Service**: On activity start, bind to `com.zebra.wirelessconnect.DeviceManagementService` via AIDL.
 - **Load Config**: Pull JSON from assets (e.g., `wwsc_sample_config.json`).
 - **Apply Changes**: Call `processZVARequest(jsonData)` on the bound service.
+
+#### The Administrator task
+When operating with Stagenow, arrange a profile like this
+- Pick the Access manager 
+- Select 'Allow caller to call service'
+  <img width="394" height="582" alt="image" src="https://github.com/user-attachments/assets/3586ddf3-f436-42a0-8ebb-49b28b979cbf" />
+- the service name must be `delegation-zebra-wirelessconnect-api-access-configuration-service`
+
 
 #### Key Code Snippet:
 ```java
