@@ -8,7 +8,7 @@
 | Permissions | Auto-revocation, one-time grants, exact alarm permission | App loses camera/location unexpectedly |
 | Native libraries | 16KB page alignment | App crashes on launch |
 | Notifications | Volume testing, cooldown behavior | Workers miss assigned tasks |
-| Multi-window | Split-screen on tablets, foldables | App crashes or renders incorrectly on ET40/ET45 |
+| Multi-window | Split-screen on tablets, foldables | App crashes or renders incorrectly on tablets like ET401, ET4x series |
 
 
 ### **Recommended Migration Timeline**
