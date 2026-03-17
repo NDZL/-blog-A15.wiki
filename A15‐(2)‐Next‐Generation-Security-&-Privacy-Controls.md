@@ -128,3 +128,17 @@ Perhaps the most impactful addition for enterprise stability is the ability to d
 These rules are defined directly in your manifest, allowing for clear, declarative configuration of your app's entry points. Refer to [this documentation link](https://developer.android.com/about/versions/15/features#expanded-intentfilter) to see an example of the Manifest syntax.
 
 By ensuring your app only responds to exactly the right triggers, you minimize user friction and bolster the overall reliability of your enterprise solutions.
+
+---
+
+### Action items for Security & Privacy
+**Developer Impact**: Android 15 further restricts when a background process can start an Activity. The `PendingIntent` creator's background launch privileges are no longer passed to the sender. Enterprise apps that use `PendingIntent` extensively (alarm-triggered workflows, geofence responses, push notification actions) must ensure the launch happens from a valid foreground context or uses a full-screen intent with proper permissions.
+
+**Action Items**:
+- Map every code path in your app that starts an Activity from a non-user-interaction context (BroadcastReceiver, Service, AlarmManager callback, geofence callback)
+- Convert background Activity launches to high-priority notifications with `fullScreenIntent` where appropriate
+- For scan-triggered workflows, ensure your app maintains foreground status (via foreground service) when expecting scans
+- Test DataWedge integration thoroughly — register a BroadcastReceiver for scan intents and verify the Activity launch still works
+- Implement the `SYSTEM_ALERT_WINDOW` permission as a fallback for critical launches if needed (though this requires MDM-managed permission grants)
+
+
