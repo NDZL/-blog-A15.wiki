@@ -18,6 +18,6 @@
 3. **Medium-term (Leverage new capabilities)**: Adopt screen recording detection for compliance, implement ApplicationStartInfo telemetry, optimize battery with new JobScheduler capabilities
 4. **Ongoing**: Test every Zebra BSP update for behavioral changes, maintain CI/CD testing on Android 15 device targets
 
-Thanks for reading through this, and Happy Coding!
+Thanks for reading through this, and ```Happy Coding!```
 
 Nicola dzl.
