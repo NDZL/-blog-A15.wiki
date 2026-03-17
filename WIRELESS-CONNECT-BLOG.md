@@ -51,7 +51,8 @@ When operating with Stagenow, arrange a profile like this
 - Pick the Access manager 
 - Select 'Allow caller to call service'
   <img width="394" height="582" alt="image" src="https://github.com/user-attachments/assets/3586ddf3-f436-42a0-8ebb-49b28b979cbf" />
-- the service name must be `delegation-zebra-wirelessconnect-api-access-configuration-service`
+- The Service Identifier must be `delegation-zebra-wirelessconnect-api-access-configuration-service`
+- the and Caller is your applicationID (from the build.gradle file)
 
 
 #### Key Code Snippet:
