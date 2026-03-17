@@ -52,3 +52,15 @@ You can test this behavior today, even if your app doesn't target Android 15. Us
 
 By using the right tool for the job, you can ensure your heavy processing tasks are completed reliably without compromising the overall performance and battery life of the enterprise device.
 
+---
+
+### Action items and tips for Optimizing Performance & Background Behavior
+**Enterprise Context**: Zebra devices in warehouse and field service are used for full 8–12 hour shifts. Battery life is a top operational concern — if devices die before the shift ends, workers are idle. Android 15's more aggressive background process management can actually help by killing wasteful background apps, but it can hurt if it kills your enterprise app's background components.
+
+**Developer Impact**: Enterprise apps must be more deliberate about what runs in the background. The system will more aggressively stop unused background processes and restrict cached apps. Apps that maintain persistent connections (to middleware, to printers, to MQTT brokers for push work orders) may find connections dropped more aggressively.
+
+- Request battery optimization exemption (REQUEST_IGNORE_BATTERY_OPTIMIZATIONS) for critical enterprise apps — or configure via EMM policy
+- Use WorkManager for periodic work instead of keeping services alive
+- For persistent connections (MQTT, WebSocket to WMS), use Firebase Cloud Messaging (FCM) high-priority messages to wake the app, rather than maintaining an always-on connection
+- Monitor ActivityManager.isBackgroundRestricted() and warn users/IT admins if the app is being restricted
+- Configure Zebra's battery optimization settings via MX to whitelist your enterprise apps
