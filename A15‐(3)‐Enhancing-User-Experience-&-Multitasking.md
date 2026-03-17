@@ -81,8 +81,11 @@ Also, this is a good [starting point](https://developer.android.com/about/versio
 - If you build or integrate remote support tools, adopt the MediaProjection single-app sharing mode
 - Adopt WindowInsetsCompat and ViewCompat.setOnApplyWindowInsetsListener() in all Activities
 - Audit every screen for content clipping, especially: toolbars, FABs, bottom navigation, scan result overlays, and status indicators
--Test on each Zebra device form factor you support (handheld vs. tablet vs. vehicle-mounted) — edge-to-edge rendering differs significantly across screen sizes
+- Test on each Zebra device form factor you support (handheld vs. tablet vs. vehicle-mounted) — edge-to-edge rendering differs significantly across screen sizes
 - For kiosk/lock-task apps, test with Zebra's Enterprise Home Screen and MX lockdown configurations to ensure system bar behavior is correct
 - Use enableEdgeToEdge() from the AndroidX Activity library as the standard entry point
 - Search your codebase for onBackPressed() overrides and migrate each to OnBackPressedCallback
-- Enable predictive back in your manifest (android:enableOnBackInvokedCallback="true") and test every workflow
+- Enable predictive back in your manifest (`android:enableOnBackInvokedCallback="true"`) and test every workflow
+- Remove `android:resizeableActivity="false"` from your manifest and test multi-window behavior
+- Ensure your app handles configuration changes (screen size, orientation) without data loss — use ViewModel or SavedStateHandle
+- Test on Zebra tablets in split-screen mode with your most common app-pairing scenarios
