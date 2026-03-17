@@ -27,7 +27,7 @@ Crucially, this indicator isn't just for awareness; it's a direct control mechan
 
 #### **Automatic Safeguards: Lock Screen Termination**
 
-Furthermore, Android 15 introduces a smart, automatic safeguard: if a user locks their device screen, any ongoing media projection is instantly and automatically stopped. This simple but powerful behavior change prevents accidental, long-running broadcasts if a user walks away from their desk or slips their phone into their pocket after a meeting.
+Furthermore, Android 15 QPR1 also introduces a smart, automatic safeguard: if a user locks their device screen, any ongoing media projection is instantly and automatically stopped. This simple but powerful behavior change prevents accidental, long-running broadcasts if a user walks away from their desk or slips their phone into their pocket after a meeting.
 
 For enterprise developers building collaboration or remote management tools, these OS-level changes provide built-in peace of mind. It ensures that your applications operate within a framework of user transparency and automatic security fallbacks, reducing the risk of accidental data exposure across your device fleet.
 
