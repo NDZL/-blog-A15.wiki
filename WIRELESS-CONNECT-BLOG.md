@@ -37,6 +37,15 @@ Similar to the wired Workstation Connect, the Wireless version also requires an 
 
 <img width="1035" height="317" alt="image" src="https://github.com/user-attachments/assets/0b0b8cba-3993-4f7e-b085-90eb420d44f6" />
 
+All its visible components are configurable from an Administrator perspective to restrict the end user actions:
+- Availability of the Tap to Connect workflow
+- Availability of the Scan to Connect workflow
+- Availability of the Available Devices service
+
+and with regard to the Settings,
+- Auto Disconnect visibility and state
+- Auto Connection visibility and state
+- Proximity Distance visibility and range
 
 
 ## The pairingapp-config Module: Your Configuration Hub
