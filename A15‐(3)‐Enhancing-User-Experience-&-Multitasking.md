@@ -46,3 +46,31 @@ These user-facing features come with a clear mandate for developers: your apps *
 With users actively splitting screens, pinning taskbars, and resizing windows, rigid, single-orientation layouts will immediately break the user experience and hinder productivity. If your UI doesn't seamlessly transition between full-screen, split-screen, and windowed modes, it will frustrate your users.
 
 To thrive in the Android 15 ecosystem, enterprise developers need to fully embrace responsive design principles. It is highly recommended to leverage tools like the Material 3 adaptive library to build fluid interfaces. Ensuring your app gracefully handles dynamic screen real estate is no longer just a design recommendation; it is a strict baseline requirement for delivering a professional, enterprise-grade application.
+
+---
+
+### **Mandatory Edge-to-Edge UI: Updating Your App's Chrome**
+
+In Android 15, edge-to-edge layouts are no longer optional—they are enforced by default for apps targeting API 35. This means your app will draw underneath the system status bar and navigation bar. While this creates a more immersive experience, it represents a breaking visual change that requires immediate attention to prevent your UI from being obscured.
+
+#### **The Core Changes**
+*   **System Bars are Transparent:** Both the gesture navigation bar and the status bar are transparent by default. Content will draw behind them unless you explicitly handle Window Insets.
+*   **Deprecated APIs:** Methods like `setNavigationBarColor` and `setStatusBarColor` are deprecated and largely ignored in Android 15. The system dictates the transparency.
+*   **Display Cutouts:** Non-floating windows are forced into `LAYOUT_IN_DISPLAY_CUTOUT_MODE_ALWAYS`, removing the black bars around camera cutouts.
+
+#### **Impact on Existing Apps**
+
+**If you are already edge-to-edge:**
+You are mostly safe. However, verify your splash screens. If you use `SHORT_EDGES` or `NEVER` for display cutouts, your app might crash on launch. Update your core splashscreen dependency or adjust your window attributes.
+
+**If you are NOT edge-to-edge (Most Apps):**
+You must take action, or your top and bottom UI elements (like FABs or lists) will be hidden behind system bars.
+*   **Material 3 (Compose):** You are mostly covered; components like `TopAppBar` handle insets automatically.
+*   **Material 2 (Compose):** You must manually apply insets using new parameters in version 1.6.0+.
+*   **Views:** Standard Material Views generally handle insets, but custom layouts, `RecyclerViews`, and `BottomSheets` require manual padding adjustments using `ViewCompat.setOnApplyWindowInsetsListener`.
+
+Testing on an Android 15 emulator is critical to identify and fix these visual regressions before release.
+Also, this is a good [starting point](https://developer.android.com/about/versions/15/behavior-changes-15#edge-to-edge) for a deep dive into these new UI changes.
+
+---
+
