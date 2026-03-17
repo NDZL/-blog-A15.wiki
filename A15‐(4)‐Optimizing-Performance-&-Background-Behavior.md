@@ -22,3 +22,13 @@ Embracing these changes isn't just about compliance; it's about engineering a hi
 
 ---
 
+### **A Smart Safeguard: Automatic Media Projection Termination**
+
+Android 15 introduces a simple yet powerful safeguard for privacy and battery life: all active media projection sessions are now automatically terminated when the user locks their device screen.
+
+This prevents a common scenario where a remote support or screen-sharing session continues to run unintentionally after a meeting, inadvertently broadcasting audio or video. Furthermore, this change is a significant win for device reliability, as it prevents forgotten recordings from silently draining the battery.
+
+For developers, this is a welcome, system-level reliability feature that enhances your application's security posture without requiring a single line of new code.
+
+---
+
