@@ -6,7 +6,7 @@ This final group covers changes to system services and background operations tha
 For frontline workers, device reliability is non-negotiable. A device must boot quickly, perform predictably, and maintain battery life throughout an entire shift. Android 15 introduces smarter restrictions on Foreground Services (FGS) to eliminate performance bottlenecks and ensure this "zero downtime" experience.
 
 #### **Eliminating "Boot Storms"**
-Historically, multiple apps attempting to launch heavy services immediately after a reboot could cause device slowdowns and battery spikes. To protect system stability, Android 15 prevents `BOOT_COMPLETED` receivers from launching resource-intensive FGS types, including `dataSync`, `camera`, `mediaPlayback`, and `mediaProjection`. 
+Historically, multiple apps attempting to launch heavy services immediately after a reboot could cause device slowdowns and battery spikes. To protect system stability, Android 15 prevents BOOT_COMPLETED receivers from launching several resource-intensive FGS types, including (but not limited to) dataSync, camera, mediaPlayback, mediaProcessing, location, microphone, phoneCall, and connectedDevice. 
 
 Attempting this will now trigger a `ForegroundServiceStartNotAllowedException`. This change is a massive win for enterprise device health, reserving critical CPU resources for immediate, user-facing tasks upon boot. Developers are encouraged to use `WorkManager` to intelligently schedule non-urgent background tasks.
 
@@ -28,7 +28,7 @@ Android 15 introduces a simple yet powerful safeguard for privacy and battery li
 
 This prevents a common scenario where a remote support or screen-sharing session continues to run unintentionally after a meeting, inadvertently broadcasting audio or video. Furthermore, this change is a significant win for device reliability, as it prevents forgotten recordings from silently draining the battery.
 
-For developers, this is a welcome, system-level reliability feature that enhances your application's security posture without requiring a single line of new code.
+For developers, the termination is system-enforced, but you should ensure your app handles the MediaProjection.Callback#onStop() callback gracefully to release resources and update UI state correctly.
 
 ---
 
@@ -43,13 +43,12 @@ The `mediaProcessing` FGS gives the Android system better visibility into your a
 To ensure fair resource usage, this new FGS comes with clear boundaries:
 *   **6-Hour Time Limit:** Your app’s `mediaProcessing` services have a cumulative runtime of 6 hours within any 24-hour period.
 *   **User Interaction Resets the Clock:** Critically, if a user brings your app to the foreground, this 6-hour timer is completely reset, giving you a fresh window for background work.
-*   **Graceful Timeouts:** When the time limit is reached, the system will call the new `Service.onTimeout()` method. Your service then has a few seconds to call `stopSelf()` to shut down gracefully. Failure to do so will result in a system-forced exception.
+*   **Graceful Timeouts:** When the time limit is reached, the system calls Service.onTimeout(int startId) (introduced in Android 14 and now extended to mediaProcessing in Android 15). Failure to stop the service promptly will result in the system throwing a RemoteServiceException, which can surface as an ANR and crash the application.
 
 For tasks that are deferrable and don't require immediate execution, `WorkManager` remains the recommended API.
 
 #### **Proactive Testing**
-You can test this behavior today, even if your app doesn't target Android 15. Use the following ADB command to enable the timeouts on a test device and ensure your app handles them correctly:
-`adb shell am compat enable FGS_INTRODUCE_TIME_LIMITS <your-package-name>`
+You can test this behavior today, even if your app doesn't target Android 15. Use the following ADB command to enable the timeouts on a test device and ensure your app handles them correctly: refer to this dedicated page from the [Android documentation](https://developer.android.com/develop/background-work/services/fgs/timeout) to learn how timeouts work.
 
 By using the right tool for the job, you can ensure your heavy processing tasks are completed reliably without compromising the overall performance and battery life of the enterprise device.
 
