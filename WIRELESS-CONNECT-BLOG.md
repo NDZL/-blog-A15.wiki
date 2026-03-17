@@ -144,6 +144,11 @@ Sample configs include:
 
 Modify these to fit your app's needs!
 
+Here is how the Pairing App UI elements match the JSON items
+
+<img width="1002" height="756" alt="image" src="https://github.com/user-attachments/assets/c681688a-9021-4747-87ce-6bc24c706472" />
+
+
 ## Integration Tips
 
 - **Permissions**: Ensure `android.permission.BIND_SERVICE` and storage permissions in `AndroidManifest.xml`.
