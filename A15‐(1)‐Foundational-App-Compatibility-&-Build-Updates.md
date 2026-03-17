@@ -102,10 +102,4 @@ Getting your app ready is a straightforward process:
 - Test on Android 15 Zebra BSP (when available) before bumping targetSdkVersion — run with targetSdkVersion 34 on Android 15 first to identify platform-level changes, then bump to 35 to identify target-gated changes
 - Rebuild all NDK components with `-Wl,-z,max-page-size=16384`
 - Contact third-party SDK vendors (including Zebra EMDK if using native components) to confirm 16KB compatibility
-- Adopt WindowInsetsCompat and ViewCompat.setOnApplyWindowInsetsListener() in all Activities
-- Audit every screen for content clipping, especially: toolbars, FABs, bottom navigation, scan result overlays, and status indicators
--Test on each Zebra device form factor you support (handheld vs. tablet vs. vehicle-mounted) — edge-to-edge rendering differs significantly across screen sizes
-- For kiosk/lock-task apps, test with Zebra's Enterprise Home Screen and MX lockdown configurations to ensure system bar behavior is correct
-- Use enableEdgeToEdge() from the AndroidX Activity library as the standard entry point
-- Search your codebase for onBackPressed() overrides and migrate each to OnBackPressedCallback
-- Enable predictive back in your manifest (android:enableOnBackInvokedCallback="true") and test every workflow
+
