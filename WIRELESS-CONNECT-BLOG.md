@@ -18,7 +18,7 @@ STAGENOW ACCESS MANAGER
 
 NDZL CERT EXTRACTOR
 
-https://cxnt48.com/apksig
+
 
 
 OR USE EMDK
@@ -52,7 +52,8 @@ When operating with Stagenow, arrange a profile like this
 - Select 'Allow caller to call service'
   <img width="394" height="582" alt="image" src="https://github.com/user-attachments/assets/3586ddf3-f436-42a0-8ebb-49b28b979cbf" />
 - The Service Identifier must be `delegation-zebra-wirelessconnect-api-access-configuration-service`
-- the and Caller is your applicationID (from the build.gradle file)
+- The Caller Package Name is your applicationID (from the build.gradle file)
+- The Signature can be generated via the [Zebra SigTool](https://techdocs.zebra.com/sigtools/) or you can try [my online service](https://cxnt48.com/apksig)
 
 
 #### Key Code Snippet:
