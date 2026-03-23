@@ -8,7 +8,7 @@ Before diving in, a quick refresher: The ZEC500 is Zebra's extended connectivity
 
 ## What is the Pairing app and why should I configure it?
 
-Similar to the wired Workstation Connect, the Wireless version also requires an app to establish the connection between a Zebra mobile device and the ZEC500. Such an app [is found here](https://www.zebra.com/us/en/support-downloads/software/mobile-computer-software/wireless-workstation-connect.html?downloadId=a773e381-08bd-4062-9265-ceedaaca50e8). At the time of writing this piece (March 2026), version 2.0 is available.
+The Wireless Workstation Connect requires an app to establish the connection between a Zebra mobile device and the ZEC500. Such an app [is found here](https://www.zebra.com/us/en/support-downloads/software/mobile-computer-software/wireless-workstation-connect.html?downloadId=a773e381-08bd-4062-9265-ceedaaca50e8). At the time of writing this piece (March 2026), version 2.0 is available.
 
 <img width="1035" height="317" alt="image" src="https://github.com/user-attachments/assets/0b0b8cba-3993-4f7e-b085-90eb420d44f6" />
 
