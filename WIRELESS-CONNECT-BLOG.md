@@ -22,7 +22,7 @@ and with regard to the Settings,
 - Auto Connection visibility and state
 - Proximity Distance visibility and range
 
-Through the APIs you can set a specific configuration; however, your app cannot actually start the connection: for that a user interaction is still required.
+Through the APIs you can set a specific configuration; however, your app cannot actually start the connection: for that, a user interaction is still required.
 
 
 ## The pairingapp-config Module: Your Configuration Hub
