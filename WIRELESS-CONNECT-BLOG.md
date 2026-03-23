@@ -1,6 +1,6 @@
 # Mastering Zebra ZEC500 APIs for Seamless Device Pairing App Configuration
 
-Hey developers! If you're working with Zebra's ZEC500 – that sleek desktop device that lets mobile screens project onto bigger displays – you're in for a treat. The `pairingapp-config` module in the [ZEC500 Developer User Guide Sample App](https://github.com/ZebraDevs/ZEC500-DEV-UG-SampleApp) is packed with APIs to handle pairing and configuration like a pro. Let's break down the key APIs, how they work, and why they're game-changers for enterprise apps.
+Hey developers! If you're working with Zebra's ZEC500 – that sleek desktop device that lets mobile screens project onto bigger displays – you're in for a treat. The `pairingapp-config` module in the [ZEC500 Developer User Guide Sample App](https://github.com/ZebraDevs/ZEC500-DEV-UG-SampleApp) is packed with APIs to handle set up and configuration like a pro. Let's break down the key APIs, how they work, and why they're game-changers for enterprise apps.
 
 ## What is the ZEC500?
 
