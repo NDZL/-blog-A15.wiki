@@ -149,6 +149,7 @@ Getting your app ready is a straightforward process:
 
 This group focuses on the significant enhancements Android 15 introduces to protect sensitive enterprise data, secure app interactions, and give users more control, leading to a more robust and trustworthy device ecosystem.
 
+<a id="private-space"></a>
 ### Private Space
 
 Private Space cannot be created inside the Work Profile. It is a feature that lives under the personal (primary) profile only. This is confirmed by both the [AOSP Private Space documentation](https://support.google.com/work/android/answer/15534296?hl=en#zippy=%2Cwhat-management-sets-can-this-feature-be-used-for) and the [Android 15 Enterprise FAQs](https://support.google.com/work/android/answer/15534296?hl=en).
@@ -260,6 +261,7 @@ Refer to [this developers' page](https://developer.android.com/identity/sign-in/
 
 ---
 
+<a id="enhanced-intent-security"></a>
 ### **Precision Deep Linking: Enhanced Intent Resolution**
 
 Deep linking is a core component of modern enterprise workflows, but until now, `IntentFilters` were relatively blunt instruments. Android 15 introduces **`UriRelativeFilterGroup`**, a sophisticated way to define granular matching rules for your application’s entry points, significantly improving device reliability.
