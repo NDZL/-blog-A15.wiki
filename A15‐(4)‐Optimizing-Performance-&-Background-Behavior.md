@@ -55,8 +55,8 @@ Here is a logcat sample from the service started at boot with the locked device.
 
 <img width="804" height="621" alt="image" src="https://github.com/user-attachments/assets/e77e1619-5435-4f17-97d9-a3c3c9b0f23e" />
 
+Feel free to run my code and discover what happens once you unlock the device!
   
-
 #### **Tying Resources to User Awareness**
 Android 15 also tackles hidden battery drain by narrowing background start exemptions. Previously, simply holding the `SYSTEM_ALERT_WINDOW` permission allowed an app to launch an FGS from the background. Now, your app must possess the permission *and* have an actively visible `TYPE_APPLICATION_OVERLAY` window. By linking heavy background processes to explicit user visibility, Android ensures that device performance remains predictable and battery life is preserved.
 
