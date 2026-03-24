@@ -57,6 +57,11 @@ You must take action, or your top and bottom UI elements (like FABs or lists) wi
 Testing on an Android 15 emulator is critical to identify and fix these visual regressions before release.
 Also, this is a good [starting point](https://developer.android.com/about/versions/15/behavior-changes-15#edge-to-edge) for a deep dive into these new UI changes.
 
+As a real-world example, here is what happened to my companion app. I red-circled the transparency that appeared in Android 15 between the notification bar and the title.
+
+<img width="499" height="193" alt="image" src="https://github.com/user-attachments/assets/7aa57805-21dc-4c2d-aa0c-a0d61303f8ac" />
+
+
 ---
 
 ### Action items for Enhancing User Experience & Multitasking
