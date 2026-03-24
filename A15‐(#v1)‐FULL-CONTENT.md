@@ -4,7 +4,7 @@
 
 ### Foundational App Compatibility & Build Updates
 
-*   [Minimum Target SDK Version Enforcement](#minimum-target-sdk-version-enforcement)
+*   [Minimum Target SDK Version Enforcement](minimum-target-sdk-version-enforcement)
 *   [16 KB Page Size Support](#16-kb-page-size-support)
 
 ### Next-Generation Security & Privacy Controls
@@ -40,7 +40,7 @@
 
 This section covers the most critical, non-negotiable changes that will require immediate attention from developers to ensure their applications can be installed and run correctly on Android 15 devices.
 
-<a id="#minimum-target-sdk-version-enforcement"></a>
+<a id="minimum-target-sdk-version-enforcement"></a>
 ### Bolstering Enterprise Security: Target SDK Version Bumped to 24
 
 In the enterprise world, stability and security are paramount. Every update should strengthen the device ecosystem against threats and ensure predictable app behavior. With Android 15, we're seeing another significant step in this direction as the minimum installable `targetSdkVersion` is increased from 23 to 24.
