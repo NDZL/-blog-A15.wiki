@@ -10,6 +10,27 @@ Historically, multiple apps attempting to launch heavy services immediately afte
 
 Attempting this will now trigger a `ForegroundServiceStartNotAllowedException`. This change is a massive win for enterprise device health, reserving critical CPU resources for immediate, user-facing tasks upon boot. Developers are encouraged to use `WorkManager` to intelligently schedule non-urgent background tasks.
 
+
+#### Direct boot in Android 15
+The previous paragraph suggested I should also dust off a topic [I've already covered for Android 13](https://developer.zebra.com/blog/androidtm-13-security-overview-direct-boot-fbe-and-more): Direct Boot.
+
+Android Direct Boot is a mode that allows specific applications and services to run on an Android device after it has been powered on but before the user has unlocked it. This is crucial for ensuring that important apps remain functional upon planned and unexpected reboots. 
+
+And while the direct boot concept [didn't change](https://developer.android.com/privacy-and-security/direct-boot) per se, Android requirements did.
+So, let's see how to manage the direct boot in Android 15 and combine a FGS start at boot time. What type of FGS can be run at boot? What device resources are available before a user unlocks it?
+
+[This module](https://github.com/NDZL/MSFT-ZFINDIT/tree/master/a15-directboot) exercises the direct boot and FGS startup at boot time in Android 15.
+
+It's worth to review to code directly:
+
+- at line 63 of the `DirectBootActivity.kt` a foreground service `DirectBootForegroundService` is set to start at boot
+
+- The service has been declared in the manifest with specific attributes
+  <img width="527" height="87" alt="image" src="https://github.com/user-attachments/assets/f48bc6df-3f88-4f85-9cfa-90aee0beec76" />
+  - it is a _bootAware_ service
+  - and its _foreground type_ is [`specialUse`](https://developer.android.com/develop/background-work/services/fgs/service-types#special-use)
+
+
 #### **Tying Resources to User Awareness**
 Android 15 also tackles hidden battery drain by narrowing background start exemptions. Previously, simply holding the `SYSTEM_ALERT_WINDOW` permission allowed an app to launch an FGS from the background. Now, your app must possess the permission *and* have an actively visible `TYPE_APPLICATION_OVERLAY` window. By linking heavy background processes to explicit user visibility, Android ensures that device performance remains predictable and battery life is preserved.
 
@@ -54,3 +75,4 @@ By using the right tool for the job, you can ensure your heavy processing tasks 
 - For persistent connections (MQTT, WebSocket to WMS), use Firebase Cloud Messaging (FCM) high-priority messages to wake the app, rather than maintaining an always-on connection
 - Monitor ActivityManager.isBackgroundRestricted() and warn users/IT admins if the app is being restricted
 - Configure Zebra's battery optimization settings via MX to whitelist your enterprise apps
+
