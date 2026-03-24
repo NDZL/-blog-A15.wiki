@@ -11,7 +11,6 @@
 
 *   [Private Space](#private-space)
 *   [Enhanced Intent Security](#enhanced-intent-security)
-*   [Preventing Malicious App Takeovers](#preventing-malicious-app-takeovers)
 *   [Hardening Network Security](#hardening-network-security)
 *   [App Recording Detection](#app-recording-detection)
 *   [Credential Manager with Integrated Biometrics](#credential-manager-with-integrated-biometrics)
@@ -170,6 +169,7 @@ For devices lacking a personal profile, so _fully managed_ by an organization, P
 
 ---
 
+<a id="hardening-network-security"></a>
 ### Hardening Your App's Communication: A Guide to Safer Intents in Android 15
 
 In a complex mobile environment, ensuring that your app communicates predictably and securely is essential. An `Intent` sent from your app should arrive at its intended destination without risk of being intercepted by an unintended component. With Android 15, Google is tightening the rules around `Intent` resolution for apps targeting API 35+, making your app's behavior more robust and secure.
