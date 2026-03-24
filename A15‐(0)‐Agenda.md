@@ -23,7 +23,6 @@
 ### Enhancing User Experience & Multitasking
 
 *   [Partial Screen Sharing](#partial-screen-sharing)
-*   [Prominent Media Projection Indicator](#prominent-media-projection-indicator)
 *   [Large Screen Multitasking](#large-screen-multitasking)
 *   [Edge-to-Edge UI Changes](#edge-to-edge-ui-changes)
 
