@@ -45,11 +45,11 @@ After a device boot or a simple reboot, the magic happens at line 45 of the `Boo
 
 Line 78 of the `DirectBootForegroundService.kt` is then executed, showing what can be achieved in such a restricted context:
 - DE Shared Preferences get correctly saved
-- Same for DE text file
+- Same for a DE text file
 - and for a DE database
-- but everything related to the _Credential Encrypted Storage_ (CE) fails to work. This list includes Contacts Providers, Calendar Providers, and Mediastore.
+- but everything related to the _Credential Encrypted Storage_ (CE) fails to work. This set includes Contacts Providers, Calendar Providers, and Mediastore.
 
-User Manager, Connectivity Manager, Alarm Manager, Settings.Global, Settings.Secure, and System Clock are instead all available.
+User Manager, Connectivity Manager, Alarm Manager, Settings.Global, Settings.Secure, and System Clock are instead all available before the user unlocks the device.
 
 
   
