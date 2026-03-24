@@ -75,6 +75,7 @@ This command provides a necessary escape hatch for development and debugging pur
 
 ---
 
+<a id="16-kb-page-size-support"></a>
 ### Future-Proof Your App: Unlocking Performance with the 16 KB Page Size Mandate
 
 As device manufacturers push the boundaries with more powerful hardware, the Android platform is evolving to take full advantage of it. With Android 15, we're seeing a significant architectural enhancement: support for 16 KB memory page sizes.
