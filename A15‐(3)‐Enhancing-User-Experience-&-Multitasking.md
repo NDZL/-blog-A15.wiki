@@ -61,13 +61,13 @@ As a real-world example, here is what happened to my companion app. I red-circle
 
 <img width="499" height="193" alt="image" src="https://github.com/user-attachments/assets/7aa57805-21dc-4c2d-aa0c-a0d61303f8ac" />
 
-After a view line of cosmetics applied, e.g.
+After a few lines of cosmetics applied, e.g.
 
 <img width="829" height="154" alt="image" src="https://github.com/user-attachments/assets/a79777e2-5f00-447a-bc0b-e528fae0f047" />
 
 appreciate the content is now hidden behind the bars
 
-<img width="592" height="186" alt="image" src="https://github.com/user-attachments/assets/a8e03283-3d9e-4573-b209-f4b65c634883" />
+<img width="500" height="150" alt="image" src="https://github.com/user-attachments/assets/a8e03283-3d9e-4573-b209-f4b65c634883" />
 
 ---
 
