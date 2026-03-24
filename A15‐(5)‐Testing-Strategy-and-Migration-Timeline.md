@@ -1,14 +1,14 @@
 ### Testing Strategy
 
-| Test Area | What to Test | Enterprise Risk if Missed |
+| Test Area | What to Test | Benefits for the Enterprise |
 |-----------|-------------|--------------------------|
-| Foreground services | All service types declared correctly, time limits respected | Scanning/tracking stops mid-shift |
-| Edge-to-edge | Every screen, every device form factor | UI elements obscured, unusable workflows |
-| Background activity launch | Scan-triggered activities, notification actions, geofence responses | Missed work items, broken scan workflows |
-| Permissions | Auto-revocation, one-time grants, exact alarm permission | App loses camera/location unexpectedly |
-| Native libraries | 16KB page alignment | App crashes on launch |
-| Notifications | Volume testing, cooldown behavior | Workers miss assigned tasks |
-| Multi-window | Split-screen on tablets, foldables | App crashes or renders incorrectly on tablets like ET401, ET4x series |
+| Foreground services | All service types declared correctly, time limits respected | Scanning/tracking won't stop mid-shift |
+| Edge-to-edge | Every screen, every device form factor | All UI elements visible, usable workflows |
+| Background activity launch | Scan-triggered activities, notification actions, geofence responses | Ensures no work items are missed, and scan workflows  capture all data|
+| Permissions | Auto-revocation, one-time grants, exact alarm permission | Camera/location are always available to apps |
+| Native libraries | 16KB page alignment | App runs smoothly on launch |
+| Notifications | Volume testing, cooldown behavior | Workers receive assigned tasks as planend |
+| Multi-window | Split-screen on tablets, foldables | Apps UI renders perfectly on tablets like ET401 series or on Workstation Connect |
 
 
 ### **Recommended Migration Timeline**
