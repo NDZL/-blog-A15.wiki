@@ -28,6 +28,7 @@ It's worth to review to code directly:
 - The service has been declared in the manifest with specific attributes
 
   <img width="527" height="87" alt="image" src="https://github.com/user-attachments/assets/f48bc6df-3f88-4f85-9cfa-90aee0beec76" />
+
   - it is a _directBootAware_ service
   - and its _foreground type_ is [`specialUse`](https://developer.android.com/develop/background-work/services/fgs/service-types#special-use)
 
@@ -35,6 +36,7 @@ Another piece is then needed: a `BootReceiver.kt`.
 - As an Intent receiver, it must be declared in the manifest too
   
   <img width="622" height="218" alt="image" src="https://github.com/user-attachments/assets/c79eba5b-3d18-4cf3-a253-579eb92a2730" />
+
   - again this is also _directBootAware_
   - it's _exported_ since it needs to be referenced by the OS
   - but overall, it defines the actions to filter: `LOCKED_BOOT_COMPLETED` (Fires BEFORE user enters PIN/password) and `BOOT_COMPLETED` (Fires AFTER user enters PIN/password)
