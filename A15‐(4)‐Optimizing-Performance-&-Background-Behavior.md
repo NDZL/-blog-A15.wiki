@@ -22,16 +22,6 @@ Embracing these changes isn't just about compliance; it's about engineering a hi
 
 ---
 
-### **A Smart Safeguard: Automatic Media Projection Termination**
-
-Android 15 introduces a simple yet powerful safeguard for privacy and battery life: all active media projection sessions are now automatically terminated when the user locks their device screen.
-
-This prevents a common scenario where a remote support or screen-sharing session continues to run unintentionally after a meeting, inadvertently broadcasting audio or video. Furthermore, this change is a significant win for device reliability, as it prevents forgotten recordings from silently draining the battery.
-
-For developers, the termination is system-enforced, but you should ensure your app handles the MediaProjection.Callback#onStop() callback gracefully to release resources and update UI state correctly.
-
----
-
 ### **Efficiently Handling Heavy Lifting: The `mediaProcessing` Foreground Service**
 
 Enterprise applications often need to perform resource-intensive operations on large files, such as transcoding a training video or converting a large dataset. Performing this work efficiently without draining the battery is critical for device stability. Android 15 introduces the new **`mediaProcessing`** foreground service (FGS) type, a specialized tool designed specifically for these long-running tasks.
