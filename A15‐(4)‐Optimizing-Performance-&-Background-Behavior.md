@@ -51,6 +51,9 @@ Line 78 of the `DirectBootForegroundService.kt` is then executed, showing what c
 
 [User Manager](https://developer.android.com/reference/android/os/UserManager), [Connectivity Manager](https://developer.android.com/reference/android/net/ConnectivityManager), [Alarm Manager](https://developer.android.com/reference/android/app/AlarmManager), [Settings.Global](https://developer.android.com/reference/android/provider/Settings.Global), [Settings.Secure](https://developer.android.com/reference/android/provider/Settings.Secure), and [System Clock](https://developer.android.com/reference/android/os/SystemClock) are instead all available before the user unlocks the device.
 
+Here is a logcat sample from the service started at boot with the locked device.
+
+<img width="804" height="621" alt="image" src="https://github.com/user-attachments/assets/e77e1619-5435-4f17-97d9-a3c3c9b0f23e" />
 
   
 
