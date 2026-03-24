@@ -18,24 +18,6 @@ By leveraging these callbacks, you can ensure your collaboration and support too
 
 ---
 
-### **Always-On Transparency: Media Projection Status Indicator**
-
-In an enterprise setting, unawareness is a security risk. Whether it's a forgotten screen-sharing session after a remote support call or a recording left running, exposing a device's screen unintentionally can lead to serious data leaks. Android 15 QPR1 addresses this directly by introducing a highly visible, system-level indicator for all media projection activities.
-
-#### **The "On-Air" Sign for Your Device**
-
-When an app initiates screen sharing, casting, or recording, Android 15 now displays a prominent, persistent chip directly in the status bar. This acts as a clear, unmissable "on-air" sign, guaranteeing that the user is continuously aware that their screen is being captured or broadcast.
-
-Crucially, this indicator isn't just for awareness; it's a direct control mechanism. Users can tap the chip at any time to immediately terminate the projection session, giving them instant authority over their privacy without needing to navigate back into the broadcasting application.
-
-#### **Automatic Safeguards: Lock Screen Termination**
-
-Furthermore, Android 15 QPR1 also introduces a smart, automatic safeguard: if a user locks their device screen, any ongoing media projection is instantly and automatically stopped. This simple but powerful behavior change prevents accidental, long-running broadcasts if a user walks away from their desk or slips their phone into their pocket after a meeting.
-
-For enterprise developers building collaboration or remote management tools, these OS-level changes provide built-in peace of mind. It ensures that your applications operate within a framework of user transparency and automatic security fallbacks, reducing the risk of accidental data exposure across your device fleet.
-
----
-
 ### **Empowering Productivity: Advanced Large Screen Multitasking**
 
 Tablets and large-screen devices are the workhorses of the modern enterprise. Whether deployed in field service, retail point-of-sale, or warehouse management, users rely on them for complex, data-heavy tasks. Android 15 supercharges this productivity by introducing powerful new multitasking capabilities that transform how users interact with their workspaces.
