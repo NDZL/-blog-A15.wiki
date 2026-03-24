@@ -40,6 +40,18 @@ Another piece is then needed: a `BootReceiver.kt`.
   - again this is also _directBootAware_
   - it's _exported_ since it needs to be referenced by the OS
   - but overall, it defines the actions to filter: `LOCKED_BOOT_COMPLETED` (Fires BEFORE user enters PIN/password) and `BOOT_COMPLETED` (Fires AFTER user enters PIN/password)
+
+After a device boot or a simple reboot, the magic happens at line 45 of the `BootReceiver.kt`. If the device had been secured with a PIN or a Password, the _Device Encrypted_ (DE) storage is available to apps.
+
+Line 78 of the `DirectBootForegroundService.kt` is then executed, showing what can be achieved in such a restricted context:
+- DE Shared Preferences get correctly saved
+- Same for DE text file
+- and for a DE database
+- but everything related to the _Credential Encrypted Storage_ (CE) fails to work. This list includes Contacts Providers, Calendar Providers, and Mediastore.
+
+User Manager, Connectivity Manager, Alarm Manager, Settings.Global, Settings.Secure, and System Clock are instead all available.
+
+
   
 
 #### **Tying Resources to User Awareness**
