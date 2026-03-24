@@ -49,7 +49,7 @@ Line 78 of the `DirectBootForegroundService.kt` is then executed, showing what c
 - and for a DE database
 - but everything related to the _Credential Encrypted Storage_ (CE) fails to work. This set includes Contacts Providers, Calendar Providers, and Mediastore.
 
-[User Manager](https://developer.android.com/reference/android/os/UserManager), [Connectivity Manager](https://developer.android.com/reference/android/net/ConnectivityManager), [Alarm Manager](https://developer.android.com/reference/android/app/AlarmManager), [Settings.Global](https://developer.android.com/reference/android/provider/Settings.Global), [Settings.Secure](https://developer.android.com/reference/android/provider/Settings.Secure), and [System Clock](https://developer.android.com/reference/android/os/SystemClock) are instead all available before the user unlocks the device.
+[USER_SERVICE and User Manager](https://developer.android.com/reference/android/os/UserManager), [CONNECTIVITY_SERVICE and Connectivity Manager](https://developer.android.com/reference/android/net/ConnectivityManager), [ALARM_SERVICE and Alarm Manager](https://developer.android.com/reference/android/app/AlarmManager), [Settings.Global](https://developer.android.com/reference/android/provider/Settings.Global), [Settings.Secure](https://developer.android.com/reference/android/provider/Settings.Secure), and [System Clock](https://developer.android.com/reference/android/os/SystemClock) are instead all available before the user unlocks the device.
 
 Here is a logcat sample from the service started at boot with the locked device.
 
