@@ -6,7 +6,7 @@
 | Edge-to-edge | Every screen, every device form factor | All UI elements visible, usable workflows |
 | Background activity launch | Scan-triggered activities, notification actions, geofence responses | Ensures no work items are missed, and scan workflows  capture all data|
 | Permissions | Auto-revocation, one-time grants, exact alarm permission | Camera/location are always available to apps |
-| Native libraries | 16KB page alignment | App runs smoothly on launch |
+| Native libraries | 16KB page alignment | App runs smoothly on launch. Apps can be submitted to Play Store |
 | Notifications | Volume testing, cooldown behavior | Workers receive assigned tasks as planend |
 | Multi-window | Split-screen on tablets, foldables | Apps UI renders perfectly on tablets like ET401 series or on Workstation Connect |
 
