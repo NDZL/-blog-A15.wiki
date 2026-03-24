@@ -1,6 +1,16 @@
 Welcome to the -blog-A15 wiki!
 
 
+DIRECT BOOT
+
+before unlocking
+<img width="1155" height="640" alt="image" src="https://github.com/user-attachments/assets/e9c3ff1a-6a55-4eac-9e4e-419b998b8f7f" />
+
+after unlocking
+<img width="1166" height="529" alt="image" src="https://github.com/user-attachments/assets/e3b84367-0192-415b-897d-1fec778c9e34" />
+
+
+
 <scratchpad>
 Let me review the wiki content from the provided URLs. Since I can't directly access these URLs, I'll work with my knowledge of Android 15 features and changes that would be covered in these four wiki sections:
 
