@@ -4,7 +4,7 @@
 
 ## Foundational App Compatibility & Build Updates
 
-*   [Minimum Target SDK Version Enforcement](minimum-target-sdk-version-enforcement)
+*   [Minimum Target SDK Version Enforcement](#minimum-target-sdk-version-enforcement)
 *   [16 KB Page Size Support](#16-kb-page-size-support)
 
 ### Next-Generation Security & Privacy Controls
