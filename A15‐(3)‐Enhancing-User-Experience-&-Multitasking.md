@@ -57,10 +57,17 @@ You must take action, or your top and bottom UI elements (like FABs or lists) wi
 Testing on an Android 15 emulator is critical to identify and fix these visual regressions before release.
 Also, this is a good [starting point](https://developer.android.com/about/versions/15/behavior-changes-15#edge-to-edge) for a deep dive into these new UI changes.
 
-As a real-world example, here is what happened to my companion app. I red-circled the transparency that appeared in Android 15 between the notification bar and the title.
+As a real-world example, here is what happened to my companion app. I red-circled the content that appeared in Android 15 behind the system bars.
 
 <img width="499" height="193" alt="image" src="https://github.com/user-attachments/assets/7aa57805-21dc-4c2d-aa0c-a0d61303f8ac" />
 
+After a view line of cosmetics applied, e.g.
+
+<img width="829" height="154" alt="image" src="https://github.com/user-attachments/assets/a79777e2-5f00-447a-bc0b-e528fae0f047" />
+
+appreciate the content is now hidden behind the bars
+
+<img width="592" height="186" alt="image" src="https://github.com/user-attachments/assets/a8e03283-3d9e-4573-b209-f4b65c634883" />
 
 ---
 
