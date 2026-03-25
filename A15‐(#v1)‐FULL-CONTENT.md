@@ -238,10 +238,14 @@ Android 15 is raising the bar for network security by restricting the use of out
 
 To prepare, developers should audit their backend infrastructure to ensure all services support TLS 1.2 or 1.3. This transition not only hardens your app’s security posture but also contributes to a more secure and reliable enterprise ecosystem. It’s a proactive step toward maintaining the highest standards of data integrity for your users.
 
-[This sample]() shows how to deal with different TLS protocol versions.
+[This code snippet](https://github.com/NDZL/-blog-A15/blob/7c5698264758da61f6bb061c938233a7cefc8a2c/a15-blog/src/main/java/com/ndzl/a15_blog/A15BlogMainActivity.kt#L270) shows how to deal with different TLS protocol versions.
 As an example, on Android 15 I got these results when probing `cxnt48.com` on port 443
 
-<img width="747" height="116" alt="image" src="https://github.com/user-attachments/assets/aa6956f7-7b92-4525-8d49-2ce6549ff410" />
+<img width="963" height="111" alt="image" src="https://github.com/user-attachments/assets/b58d5193-7910-4d1a-85fb-8db5e16bdf32" />
+
+Differently, for `www.anthropic.com:443` TLS v1.3 is also supported.
+
+<img width="842" height="198" alt="image" src="https://github.com/user-attachments/assets/1d3aa4b0-c77f-4f9a-9f91-11533353e1e5" />
 
 
 <a id="app-recording-detection"></a>
