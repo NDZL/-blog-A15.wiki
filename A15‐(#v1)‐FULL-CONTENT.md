@@ -259,7 +259,7 @@ This API enables **granular, app-level DLP (Data Loss Prevention)** rather than 
 - Update your security documentation and HIPAA/SOX compliance controls to reference this new capability
 - Consider logging detection events to your enterprise audit trail (Splunk, etc.)
 
-[Here is the code](https://github.com/NDZL/-blog-A15/blob/ca0dcccbdc2ea885e1b5ca4e0bb20ee9d6722e80/a15-blog/src/main/java/com/ndzl/a15_blog/A15BlogMainActivity.kt#L160) I used to exercise this feature.
+[Here is the code](https://github.com/NDZL/-blog-A15/blob/master/a15-blog/src/main/java/com/ndzl/a15_blog/A15BlogMainActivity.kt#L200) I used to exercise this feature.
 
 I started with a screen where sensitive information is displayed
 
