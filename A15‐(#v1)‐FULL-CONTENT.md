@@ -12,7 +12,7 @@
 *   [Private Space](#private-space)
 *   [Enhanced Intent Security](#enhanced-intent-security)
 *   [Hardening Network Security](#legact-tls)
-*   [App Recording Detection](#app-recording-detection)
+*   [App/Screen Recording Detection](#app-recording-detection)
 *   [Credential Manager with Integrated Biometrics](#credential-manager-with-integrated-biometrics)
 *   [More Precise Intent Resolution](#more-precise-intent-resolution)
 
@@ -240,15 +240,15 @@ To prepare, developers should audit their backend infrastructure to ensure all s
 
 
 <a id="app-recording-detection"></a>
-### **App Recording Detection**
+### **App/Screen Recording Detection**
 
-**Enterprise Context**: This is a significant feature for **compliance-sensitive enterprise apps**:
-- **Financial services apps** displaying account balances or trading screens (SOX, SEC compliance)
-- **Healthcare apps** showing patient records (HIPAA — screen recording of PHI is a breach vector)
-- **Retail apps** displaying employee PII or payroll information
+This is a significant feature for **compliance-sensitive enterprise apps**:
+- **Financial services apps** displaying account balances or trading screens (e.g. US SOX and SEC compliance)
+- **Healthcare apps** showing patient records like GDPR, HIPAA compliance — screen recording of protected healthcare information (PHI) is a breach vector
+- **Retail apps** displaying employee personal identifiable information (PII) or payroll information
 - **Corporate email/chat** apps with confidential communications
 
-**Developer Impact**: Android 15's `WindowManager#addScreenRecordingCallback()` lets your app detect when the screen is being recorded and respond — by masking sensitive data, showing a warning, or blocking the operation. Previously, enterprise developers had to rely on `FLAG_SECURE` (which blocks screenshots but has limited recording detection) or Zebra's MX layer to disable screen capture device-wide.
+Android 15's `WindowManager#addScreenRecordingCallback()` lets your app detect when the screen is being recorded and respond — by masking sensitive data, showing a warning, or blocking the operation. Previously, enterprise developers had to rely on `FLAG_SECURE` (which blocks screenshots but has limited recording detection) or Zebra's MX layer to disable screen capture device-wide.
 
 This API enables **granular, app-level DLP (Data Loss Prevention)** rather than device-wide lockdown, which is better for COPE/BYOD where you can't disable screen recording for the whole device.
 
@@ -259,7 +259,16 @@ This API enables **granular, app-level DLP (Data Loss Prevention)** rather than 
 - Update your security documentation and HIPAA/SOX compliance controls to reference this new capability
 - Consider logging detection events to your enterprise audit trail (Splunk, etc.)
 
-[Here is the code](https://github.com/NDZL/-blog-A15/blob/ca0dcccbdc2ea885e1b5ca4e0bb20ee9d6722e80/a15-blog/src/main/java/com/ndzl/a15_blog/A15BlogMainActivity.kt#L160) I used to exercise this feature
+[Here is the code](https://github.com/NDZL/-blog-A15/blob/ca0dcccbdc2ea885e1b5ca4e0bb20ee9d6722e80/a15-blog/src/main/java/com/ndzl/a15_blog/A15BlogMainActivity.kt#L160) I used to exercise this feature.
+
+I started with a screen where sensitive information is displayed
+
+<img width="391" height="198" alt="image" src="https://github.com/user-attachments/assets/3d54a20f-49ef-4c16-aaba-517c2931b05e" />
+
+The recording detection is active. Note how the sensitive information gets masked since the recording's first instance.
+
+<img width="314" height="528" alt="image" src="https://github.com/user-attachments/assets/e75be01c-c498-47a1-a013-d9d51e616f03" />
+
 
 The official documentation [is found here](https://developer.android.com/about/versions/15/features#screen-recording-detection).
 
