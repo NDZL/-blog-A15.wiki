@@ -261,7 +261,7 @@ This API enables **granular, app-level DLP (Data Loss Prevention)** rather than 
 
 [Here is the code](https://github.com/NDZL/-blog-A15/blob/ca0dcccbdc2ea885e1b5ca4e0bb20ee9d6722e80/a15-blog/src/main/java/com/ndzl/a15_blog/A15BlogMainActivity.kt#L160) I used to exercise this feature
 
-The offical documentation [is found here](https://developer.android.com/about/versions/15/features#screen-recording-detection).
+The official documentation [is found here](https://developer.android.com/about/versions/15/features#screen-recording-detection).
 
 ---
 
