@@ -241,7 +241,27 @@ To prepare, developers should audit their backend infrastructure to ensure all s
 
 <a id="app-recording-detection"></a>
 ### **App Recording Detection**
-An implementation example [is found here](https://developer.android.com/about/versions/15/features#screen-recording-detection).
+
+**Enterprise Context**: This is a significant feature for **compliance-sensitive enterprise apps**:
+- **Financial services apps** displaying account balances or trading screens (SOX, SEC compliance)
+- **Healthcare apps** showing patient records (HIPAA — screen recording of PHI is a breach vector)
+- **Retail apps** displaying employee PII or payroll information
+- **Corporate email/chat** apps with confidential communications
+
+**Developer Impact**: Android 15's `WindowManager#addScreenRecordingCallback()` lets your app detect when the screen is being recorded and respond — by masking sensitive data, showing a warning, or blocking the operation. Previously, enterprise developers had to rely on `FLAG_SECURE` (which blocks screenshots but has limited recording detection) or Zebra's MX layer to disable screen capture device-wide.
+
+This API enables **granular, app-level DLP (Data Loss Prevention)** rather than device-wide lockdown, which is better for COPE/BYOD where you can't disable screen recording for the whole device.
+
+**Action Items**:
+- Implement `addScreenRecordingCallback()` on Activities displaying PII, PHI, financial data, or classified information
+- Define a response strategy: mask data fields, show a "recording detected" overlay, or log an audit event to your SIEM
+- Combine with `FLAG_SECURE` for defense-in-depth on the most sensitive screens
+- Update your security documentation and HIPAA/SOX compliance controls to reference this new capability
+- Consider logging detection events to your enterprise audit trail (Splunk, etc.)
+
+[Here is the code](https://github.com/NDZL/-blog-A15/blob/ca0dcccbdc2ea885e1b5ca4e0bb20ee9d6722e80/a15-blog/src/main/java/com/ndzl/a15_blog/A15BlogMainActivity.kt#L160) I used to exercise this feature
+
+The offical documentation [is found here](https://developer.android.com/about/versions/15/features#screen-recording-detection).
 
 ---
 
