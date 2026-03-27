@@ -6,8 +6,8 @@ This release is all about creating a more secure and stable ecosystem. In this d
 
 ## Foundational App Compatibility & Build Updates
 
-*   [Minimum Target SDK Version Enforcement](#minimum-target-sdk-version-enforcement)
-*   [16 KB Page Size Support](#16-kb-page-size-support)
+*   [Minimum Target SDK Version Enforcement](#minimum-target)
+*   [16 KB Page Size Support](#16-kb)
 
 ### Next-Generation Security & Privacy Controls
 
@@ -44,7 +44,8 @@ This release is all about creating a more secure and stable ecosystem. In this d
 
 This section covers the most critical, non-negotiable changes that will require immediate attention from developers to ensure their applications can be installed and run correctly on Android™ 15 devices.
 
-<a id="minimum-target-sdk-version-enforcement"></a>
+<a id="minimum-target-sdk"></a>
+
 ### Bolstering Enterprise Security: Target SDK Version Bumped to 24
 
 In the enterprise world, stability and security are paramount. Every update should strengthen the device ecosystem against threats and ensure predictable app behavior. With Android 15, we're seeing another significant step in this direction as the minimum installable `targetSdkVersion` is increased from 23 to 24.
@@ -77,9 +78,10 @@ adb install --bypass-low-target-sdk-block FILENAME.apk
 
 This command provides a necessary escape hatch for development and debugging purposes, ensuring you can still manage legacy app validation while moving your production applications forward.
 
----
+<br>
 
-<a id="16-kb-page-size-support"></a>
+<a id="16-kb"></a>
+
 ### Future-Proof Your App: Unlocking Performance with the 16 KB Page Size Mandate
 
 As device manufacturers push the boundaries with more powerful hardware, the Android platform is evolving to take full advantage of it. With Android 15, we're seeing a significant architectural enhancement: support for 16 KB memory page sizes.
@@ -137,7 +139,7 @@ Getting your app ready is a straightforward process:
 3.  **Test Thoroughly:** Use the Android 15 Emulator system images configured for a 16 KB page size to validate that your app runs flawlessly.
 4.  **Act Before May 31, 2026:** If you are operating under an extension, this is your absolute final deadline. Plan your release cycle accordingly to avoid being locked out of updates for 16 KB devices.
 
----
+<br>
 
 ### Action Items Recap for Foundational App Compatibility & Build Updates
 - Audit your current targetSdkVersion and catalog every behavioral change between your current target and SDK 35
