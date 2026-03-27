@@ -44,7 +44,7 @@ This release is all about creating a more secure and stable ecosystem. In this d
 
 This section covers the most critical, non-negotiable changes that will require immediate attention from developers to ensure their applications can be installed and run correctly on Android™ 15 devices.
 
-<a id="minimum-target-sdk"></a>
+<a id="minimum-target"></a>
 
 ### Bolstering Enterprise Security: Target SDK Version Bumped to 24
 
