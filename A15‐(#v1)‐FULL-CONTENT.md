@@ -2,7 +2,7 @@
 
 <p><span style="float: left; font-size: 4.5em; line-height: 0.8; margin-right: 0.1em; font-weight: bold;">G</span>et ready, developers! Android 15 is on the horizon, and it’s more than just an incremental update—it's a significant leap forward designed to enhance the stability, security, and performance of our enterprise solutions. While new OS updates often feel like a list of hurdles, Android 15 is packed with powerful new APIs and platform changes that we can leverage to build more robust, efficient, and reliable applications with a focus on zero downtime.
 
-<p>This release is all about creating a more secure and stable ecosystem. In this deep-dive, we'll explore everything you need to know, from crucial Foreground Service restrictions to exciting new UX enhancements for large screens. Let's dive in and get your apps ready to harness the full potential of Android 15.</p>. The following are the topics I've covered:
+This release is all about creating a more secure and stable ecosystem. In this deep-dive, we'll explore everything you need to know, from crucial Foreground Service restrictions to exciting new UX enhancements for large screens. Let's dive in and get your apps ready to harness the full potential of Android 15. The following are the topics I've covered:
 
 ## Foundational App Compatibility & Build Updates
 
