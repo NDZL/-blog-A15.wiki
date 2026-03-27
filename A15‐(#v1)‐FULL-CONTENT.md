@@ -28,7 +28,7 @@
 
 *   [Foreground Service Restrictions at Boot](#foreground-service-restrictions-at-boot)
 *   [Direct Boot](#direct-boot)
-*   [New `mediaProcessing` Foreground Service](#new-mediaprocessing-foreground-service)
+*   [New `mediaProcessing` Foreground Service](#new-mediaprocessing-fgs)
 
 ### Testing Strategy and Migration Timeline
 
@@ -507,6 +507,7 @@ Embracing these changes isn't just about compliance; it's about engineering a hi
 
 ---
 
+<a id="new-mediaprocessing-fgs"></a>
 ### **Efficiently Handling Heavy Lifting: The `mediaProcessing` Foreground Service**
 
 Enterprise applications often need to perform resource-intensive operations on large files, such as transcoding a training video or converting a large dataset. Performing this work efficiently without draining the battery is critical for device stability. Android 15 introduces the new **`mediaProcessing`** foreground service (FGS) type, a specialized tool designed specifically for these long-running tasks.
