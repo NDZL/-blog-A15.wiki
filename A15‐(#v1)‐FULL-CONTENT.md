@@ -1,4 +1,4 @@
-# Android 15: A Blueprint for the Modern Enterprise
+# Android™ 15: A Blueprint for the Modern Enterprise
 
 ---
 
@@ -39,7 +39,7 @@
 ## Foundational App Compatibility & Build Updates
 
 
-This section covers the most critical, non-negotiable changes that will require immediate attention from developers to ensure their applications can be installed and run correctly on Android 15 devices.
+This section covers the most critical, non-negotiable changes that will require immediate attention from developers to ensure their applications can be installed and run correctly on Android™ 15 devices.
 
 <a id="minimum-target-sdk-version-enforcement"></a>
 ### Bolstering Enterprise Security: Target SDK Version Bumped to 24
