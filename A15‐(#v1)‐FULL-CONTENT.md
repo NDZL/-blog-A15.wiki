@@ -10,10 +10,10 @@
 ### Next-Generation Security & Privacy Controls
 
 *   [Private Space](#private-space)
-*   [Enhanced Intent Security](#enhanced-intent-security)
 *   [Hardening Network Security](#legact-tls)
 *   [App/Screen Recording Detection](#app-recording-detection)
 *   [Credential Manager with Integrated Biometrics](#credential-manager-with-integrated-biometrics)
+*   [Enhanced Intent Security](#enhanced-intent-security)
 *   [More Precise Intent Resolution](#more-precise-intent-resolution)
 
 
@@ -283,6 +283,7 @@ The official documentation [is found here](https://developer.android.com/about/v
 
 ---
 
+<a id="#credential-manager-with-integrated-biometrics"></a>
 ### Key Improvements in Android 15 Credential Manager
 
 #### Automatic Biometric Prompt in the Bottom Sheet
