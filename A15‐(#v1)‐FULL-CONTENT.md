@@ -437,6 +437,7 @@ appreciate the content is now hidden behind the bars
 This final group covers changes to system services and background operations that developers can leverage to build more efficient and battery-friendly applications, contributing to overall device reliability and a "zero downtime" goal.
 
 
+<a id="foreground-service-restrictions-at-boot"></a>
 ### **Guaranteeing Zero Downtime: Smarter Boot and Background Behaviors**
 
 For frontline workers, device reliability is non-negotiable. A device must boot quickly, perform predictably, and maintain battery life throughout an entire shift. Android 15 introduces smarter restrictions on Foreground Services (FGS) to eliminate performance bottlenecks and ensure this "zero downtime" experience.
