@@ -12,7 +12,7 @@ This release is all about creating a more secure and stable ecosystem. In this d
 ### Next-Generation Security & Privacy Controls
 
 *   [Private Space](#private-space)
-*   [Safer Intents](#hardening-network-security)
+*   [Safer Intents](#network-security)
 *   [Background Launch protection](#background-start)
 *   [Phasing out legacy TLS](#legacy-tls)
 *   [App/Screen Recording Detection](#app-recording-detection)
@@ -174,7 +174,7 @@ For devices lacking a personal profile, so _fully managed_ by an organization, P
 
 ---
 
-<a id="hardening-network-security"></a>
+<a id="network-security"></a>
 ### Hardening Your App's Communication: A Guide to Safer Intents in Android 15
 
 In a complex mobile environment, ensuring that your app communicates predictably and securely is essential. An `Intent` sent from your app should arrive at its intended destination without risk of being intercepted by an unintended component. With Android 15, Google is tightening the rules around `Intent` resolution for apps targeting API 35+, making your app's behavior more robust and secure.
