@@ -12,7 +12,7 @@ This release is all about creating a more secure and stable ecosystem. In this d
 ### Next-Generation Security & Privacy Controls
 
 *   [Private Space](#private-space)
-*   [Hardening Network Security](#legact-tls)
+*   [Hardening Network Security](#legacy-tls)
 *   [App/Screen Recording Detection](#app-recording-detection)
 *   [Credential Manager with Integrated Biometrics](#credential-manager-with-integrated-biometrics)
 *   [Enhanced Intent Security](#enhanced-intent-security)
@@ -147,7 +147,7 @@ Getting your app ready is a straightforward process:
 
 ---------------------------------------------------
 
-## [next-generation-security--privacy-controls](#next-generation-security--privacy-controls)
+## Next Generation Security
 
 
 This group focuses on the significant enhancements Android 15 introduces to protect sensitive enterprise data, secure app interactions, and give users more control, leading to a more robust and trustworthy device ecosystem.
