@@ -6,18 +6,18 @@ This release is all about creating a more secure and stable ecosystem. In this d
 
 ## Foundational App Compatibility & Build Updates
 
-*   [Minimum Target SDK Version Enforcement](#minimum-target)
-*   [16 KB Page Size Support](#16-kb)
+*   [Minimum Target SDK Version Enforcement](#bolstering-enterprise-security-target-sdk-version-bumped-to-24)
+*   [16 KB Page Size Support](#future-proof-your-app-unlocking-performance-with-the-16-kb-page-size-mandate)
 
 ### Next-Generation Security & Privacy Controls
 
 *   [Private Space](#private-space)
-*   [Safer Intents](#netsec)
-*   [Background Launch protection](#backgrndstart)
-*   [Phasing out legacy TLS](#legacy-tls)
-*   [App/Screen Recording Detection](#app-recording-detection)
-*   [Credential Manager with Integrated Biometrics](#credential-manager-with-integrated-biometrics)
-*   [Enhanced Intent Security](#enhanced-intent-security)
+*   [Safer Intents](#hardening-your-app-s-communication-a-guide-to-safer-intents-in-android-15)
+*   [Background Launch protection](#protecting-your-app-s-foreground-background-launch-restrictions-in-android-15)
+*   [Phasing out legacy TLS](#-hardening-network-security-retiring-legacy-tls-)
+*   [App/Screen Recording Detection](#-app-screen-recording-detection-)
+*   [Credential Manager with Integrated Biometrics](#key-improvements-in-android-15-credential-manager)
+*   [Enhanced Intent Security](#-precision-deep-linking-enhanced-intent-resolution-)
 
 
 ### Enhancing User Experience & Multitasking
