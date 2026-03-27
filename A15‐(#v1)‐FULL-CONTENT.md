@@ -22,20 +22,20 @@ This release is all about creating a more secure and stable ecosystem. In this d
 
 ### Enhancing User Experience & Multitasking
 
-*   [Partial Screen Sharing](#partial-screen-sharing)
-*   [Large Screen Multitasking](#large-screen-multitasking)
-*   [Edge-to-Edge UI Changes](#edge-to-edge-ui-changes)
+*   [Partial Screen Sharing](#-focused-collaboration-partial-screen-sharing-)
+*   [Large Screen Multitasking](#-empowering-productivity-advanced-large-screen-multitasking-)
+*   [Edge-to-Edge UI Changes](#-mandatory-edge-to-edge-ui-updating-your-app-s-chrome-)
 
 
 ### Optimizing Performance & Background Behavior
 
-*   [Foreground Service Restrictions at Boot](#foreground-service-restrictions-at-boot)
-*   [Direct Boot](#direct-boot)
-*   [New `mediaProcessing` Foreground Service](#new-mediaprocessing-fgs)
+*   [Foreground Service Restrictions at Boot](#-guaranteeing-zero-downtime-smarter-boot-and-background-behaviors-)
+*   [Direct Boot](#direct-boot-in-android-15)
+*   [New `mediaProcessing` Foreground Service](#-efficiently-handling-heavy-lifting-the-mediaprocessing-foreground-service-)
 
 ### Testing Strategy and Migration Timeline
-* [Suggested Testing Actions](#testing-actions)
-* [Suggested Migration Actions](#migration-actions)
+* [Suggested Testing Actions](#testing-strategy)
+* [Suggested Migration Actions](#-recommended-migration-timeline-)
 
 ----------------------------------
 
