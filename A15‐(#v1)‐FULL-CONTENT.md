@@ -12,8 +12,8 @@ This release is all about creating a more secure and stable ecosystem. In this d
 ### Next-Generation Security & Privacy Controls
 
 *   [Private Space](#private-space)
-*   [Safer Intents](#network-security)
-*   [Background Launch protection](#background-start)
+*   [Safer Intents](#netsec)
+*   [Background Launch protection](#backgrndstart)
 *   [Phasing out legacy TLS](#legacy-tls)
 *   [App/Screen Recording Detection](#app-recording-detection)
 *   [Credential Manager with Integrated Biometrics](#credential-manager-with-integrated-biometrics)
@@ -176,7 +176,7 @@ For devices lacking a personal profile, so _fully managed_ by an organization, P
 
 <br>
 
-<a id="network-security"></a>
+<a id="netsec"></a>
 ### Hardening Your App's Communication - A Guide to Safer Intents in Android 15
 
 In a complex mobile environment, ensuring that your app communicates predictably and securely is essential. An `Intent` sent from your app should arrive at its intended destination without risk of being intercepted by an unintended component. With Android 15, Google is tightening the rules around `Intent` resolution for apps targeting API 35+, making your app's behavior more robust and secure.
@@ -224,7 +224,7 @@ By enabling this check in your debug builds ahead of your API 35 migration, you 
 
 <br>
 
-<a id="background-start"></a>
+<a id="backgrndstart"></a>
 ### Protecting Your App's Foreground: Background Launch Restrictions in Android 15
 
 The Android platform has been progressively restricting background apps from unexpectedly jumping into the foreground. Android 15 continues this work, closing loopholes that could be exploited to hijack the user experience or elevate privileges.
