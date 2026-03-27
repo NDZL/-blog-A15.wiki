@@ -448,6 +448,7 @@ Historically, multiple apps attempting to launch heavy services immediately afte
 Attempting this will now trigger a `ForegroundServiceStartNotAllowedException`. This change is a massive win for enterprise device health, reserving critical CPU resources for immediate, user-facing tasks upon boot. Developers are encouraged to use `WorkManager` to intelligently schedule non-urgent background tasks.
 
 
+<a id="direct-boot"></a>
 #### Direct boot in Android 15
 The previous paragraph suggested I should also dust off a topic [I've already covered for Android 13](https://developer.zebra.com/blog/androidtm-13-security-overview-direct-boot-fbe-and-more): Direct Boot.
 
