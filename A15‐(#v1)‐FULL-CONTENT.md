@@ -12,6 +12,7 @@ This release is all about creating a more secure and stable ecosystem. In this d
 ### Next-Generation Security & Privacy Controls
 
 *   [Private Space](#private-space)
+*   [Safer Intents](#hardening-network-security)
 *   [Background Launch protection](#background-start)
 *   [Hardening Network Security](#legacy-tls)
 *   [App/Screen Recording Detection](#app-recording-detection)
