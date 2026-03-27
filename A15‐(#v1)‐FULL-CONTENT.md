@@ -235,7 +235,7 @@ Previously, an app with any visible UI element — such as a system alert window
 
 ---
 
-<a id="legact-tls"></a>
+<a id="legacy-tls"></a>
 ### **Hardening Network Security: Retiring Legacy TLS**
 
 Android 15 is raising the bar for network security by restricting the use of outdated TLS 1.0 and 1.1 protocols. While these versions have been deprecated for years, apps targeting Android 15 will now be disallowed from using them for network connections.
