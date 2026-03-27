@@ -12,11 +12,11 @@ This release is all about creating a more secure and stable ecosystem. In this d
 ### Next-Generation Security & Privacy Controls
 
 *   [Private Space](#private-space)
+*   [Background Launch protection](#background-start)
 *   [Hardening Network Security](#legacy-tls)
 *   [App/Screen Recording Detection](#app-recording-detection)
 *   [Credential Manager with Integrated Biometrics](#credential-manager-with-integrated-biometrics)
 *   [Enhanced Intent Security](#enhanced-intent-security)
-*   [Starting Activities from the background](#background-start)
 
 
 ### Enhancing User Experience & Multitasking
@@ -221,6 +221,7 @@ By enabling this check in your debug builds ahead of your API 35 migration, you 
 
 ---
 
+<a id="background-start"></a>
 ### Protecting Your App's Foreground: Background Launch Restrictions in Android 15
 
 The Android platform has been progressively restricting background apps from unexpectedly jumping into the foreground. Android 15 continues this work, closing loopholes that could be exploited to hijack the user experience or elevate privileges.
@@ -326,7 +327,7 @@ By ensuring your app only responds to exactly the right triggers, you minimize u
 
 ---
 
-<a id="background-start"></a>
+
 ### Action items for Security & Privacy
 **Developer Impact**: Android 15 further restricts when a background process can start an Activity. The `PendingIntent` creator's background launch privileges are no longer passed to the sender. Enterprise apps that use `PendingIntent` extensively (alarm-triggered workflows, geofence responses, push notification actions) must ensure the launch happens from a valid foreground context or uses a full-screen intent with proper permissions. Refer to this [updated documentation](https://developer.android.com/guide/components/activities/background-starts) to learn more a each specific use case and the dependency from the API levels.
 
