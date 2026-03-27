@@ -172,7 +172,7 @@ So Private Space is not entirely beyond IT's reach on all device types—only on
 
 For devices lacking a personal profile, so _fully managed_ by an organization, Private Space is not available at all.
 
----
+<br>
 
 <a id="network-security"></a>
 ### Hardening Your App's Communication - A Guide to Safer Intents in Android 15
@@ -220,7 +220,7 @@ override fun onCreate() {
 
 By enabling this check in your debug builds ahead of your API 35 migration, you can identify and fix any legacy `Intent` patterns before they become runtime failures — ensuring a smooth transition to Android 15 and a more secure, robust application for your users.
 
----
+<br>
 
 <a id="background-start"></a>
 ### Protecting Your App's Foreground: Background Launch Restrictions in Android 15
@@ -235,7 +235,7 @@ In Android 14, I covered `setPendingIntentBackgroundActivityStartMode()`, which 
 
 Previously, an app with any visible UI element — such as a system alert window or overlay — could exploit that presence to qualify for background activity launches. Android 15 closes this: a visible window alone is no longer sufficient to grant background launch rights. Foreground transitions must now be explicitly authorized.
 
----
+<br>
 
 <a id="legacy-tls"></a>
 ### **Hardening Network Security: Retiring Legacy TLS**
@@ -253,6 +253,7 @@ Differently, for `www.anthropic.com:443` TLS v1.3 is also supported.
 
 <img width="842" height="198" alt="image" src="https://github.com/user-attachments/assets/1d3aa4b0-c77f-4f9a-9f91-11533353e1e5" />
 
+<br>
 
 <a id="app-recording-detection"></a>
 ### **App/Screen Recording Detection**
@@ -287,7 +288,7 @@ The recording detection is active. Note how the sensitive information gets maske
 
 The official documentation [is found here](https://developer.android.com/about/versions/15/features#screen-recording-detection).
 
----
+<br>
 
 <a id="credential-manager-with-integrated-biometrics"></a>
 ### Key Improvements in Android 15 Credential Manager
@@ -308,7 +309,7 @@ The official documentation [is found here](https://developer.android.com/about/v
 
 Refer to [this developers' page](https://developer.android.com/identity/sign-in/single-tap-biometric) for a full coverage of this new feature.
 
----
+<br>
 
 <a id="enhanced-intent-security"></a>
 ### **Precision Deep Linking: Enhanced Intent Resolution**
@@ -326,7 +327,7 @@ These rules are defined directly in your manifest, allowing for clear, declarati
 
 By ensuring your app only responds to exactly the right triggers, you minimize user friction and bolster the overall reliability of your enterprise solutions.
 
----
+<br>
 
 
 ### Action items for Security & Privacy
@@ -340,7 +341,7 @@ By ensuring your app only responds to exactly the right triggers, you minimize u
 - Implement the `SYSTEM_ALERT_WINDOW` permission as a fallback for critical launches if needed (though this requires MDM-managed permission grants)
 
 
-------------------------------------------------
+---
 
 
 
