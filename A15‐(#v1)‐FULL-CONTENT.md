@@ -31,6 +31,8 @@
 *   [New `mediaProcessing` Foreground Service](#new-mediaprocessing-fgs)
 
 ### Testing Strategy and Migration Timeline
+* [Suggested Testing Actions](#testing-actions)
+* [Suggested Migration Actions](#migration-actions)
 
 ----------------------------------
 
@@ -543,6 +545,7 @@ By using the right tool for the job, you can ensure your heavy processing tasks 
 
 -----------------------------------------
 
+<a id="testing-actions"></a>
 ### Testing Strategy
 
 | Test Area | What to Test | Benefits for the Enterprise |
@@ -555,7 +558,7 @@ By using the right tool for the job, you can ensure your heavy processing tasks 
 | Notifications | Volume testing, cooldown behavior | Workers receive assigned tasks as planend |
 | Multi-window | Split-screen on tablets, foldables | Apps UI renders perfectly on tablets like ET401 series or on Workstation Connect |
 
-
+<a id="migration-actions"></a>
 ### **Recommended Migration Timeline**
 
 1. **Immediate (Pre-device-refresh)**: Fix 16KB page alignment in native libraries, audit foreground service types, fix `onBackPressed()` deprecation
