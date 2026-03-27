@@ -340,6 +340,8 @@ By ensuring your app only responds to exactly the right triggers, you minimize u
 
 This section details the features that improve the user-facing experience, particularly on the large-screen devices common in enterprise deployments. These changes help create a more intuitive and productive user environment.
 
+
+<a id="#partial-screen-sharing"></a>
 ### **Focused Collaboration: Partial Screen Sharing**
 
 Screen sharing is essential for remote IT support, training, and client presentations. However, sharing an entire device screen is a massive privacy liability in a corporate setting. Android 15 addresses this by standardizing **Partial Screen Sharing** (a feature first introduced in Android 14 QPR2), allowing users to share or record just a single app window.
@@ -357,6 +359,8 @@ By leveraging these callbacks, you can ensure your collaboration and support too
 
 ---
 
+
+<a id="#large-screen-multitasking"></a>
 ### **Empowering Productivity: Advanced Large Screen Multitasking**
 
 Tablets and large-screen devices are the workhorses of the modern enterprise. Whether deployed in field service, retail point-of-sale, or warehouse management, users rely on them for complex, data-heavy tasks. Android 15 supercharges this productivity by introducing powerful new multitasking capabilities that transform how users interact with their workspaces.
