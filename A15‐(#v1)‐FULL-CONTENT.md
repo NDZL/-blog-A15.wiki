@@ -14,7 +14,7 @@ This release is all about creating a more secure and stable ecosystem. In this d
 *   [Private Space](#private-space)
 *   [Safer Intents](#hardening-network-security)
 *   [Background Launch protection](#background-start)
-*   [Hardening Network Security](#legacy-tls)
+*   [Phasing out legacy TLS](#legacy-tls)
 *   [App/Screen Recording Detection](#app-recording-detection)
 *   [Credential Manager with Integrated Biometrics](#credential-manager-with-integrated-biometrics)
 *   [Enhanced Intent Security](#enhanced-intent-security)
