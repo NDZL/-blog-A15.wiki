@@ -377,6 +377,8 @@ To thrive in the Android 15 ecosystem, enterprise developers need to fully embra
 
 ---
 
+
+<a id="edge-to-edge-ui-changes"></a>
 ### **Mandatory Edge-to-Edge UI: Updating Your App's Chrome**
 
 In Android 15, edge-to-edge layouts are no longer optional—they are enforced by default for apps targeting API 35. This means your app will draw underneath the system status bar and navigation bar. While this creates a more immersive experience, it represents a breaking visual change that requires immediate attention to prevent your UI from being obscured.
