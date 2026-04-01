@@ -45,10 +45,10 @@ This release is all about creating a more secure and stable ecosystem. In this d
 
 * [Announcing the Android Migration Framework](#-Announcing-the-Android-Migration-Framework-)
 
----
-
 <br>
 
+---
+ 
 ## Foundational App Compatibility & Build Updates
 
 
