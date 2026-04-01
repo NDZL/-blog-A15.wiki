@@ -48,6 +48,9 @@ This release is all about creating a more secure and stable ecosystem. In this d
 <br>
 
 ---
+
+<br>
+
  
 ## Foundational App Compatibility & Build Updates
 
@@ -158,7 +161,12 @@ Getting your app ready is a straightforward process:
 - Rebuild all NDK components with `-Wl,-z,max-page-size=16384` ([Linker's options](https://linux.die.net/man/1/ld))
 - Contact third-party SDK vendors (including Zebra) to confirm 16KB compatibility
 
----------------------------------------------------
+<br>
+
+---
+
+<br>
+
 
 ## Next Generation Security
 
@@ -356,6 +364,8 @@ By ensuring your app only responds to exactly the right triggers, you minimize u
 <br>
 
 ---
+
+<br>
  
 ## Enhancing User Experience & Multitasking
 
@@ -455,6 +465,7 @@ appreciate the content is now hidden behind the bars
 <br>
 
 ---
+
 
 ## Optimizing Performance & Background Behavior
 
