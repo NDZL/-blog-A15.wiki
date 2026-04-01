@@ -353,9 +353,11 @@ By ensuring your app only responds to exactly the right triggers, you minimize u
 - Implement the `SYSTEM_ALERT_WINDOW` permission as a fallback for critical launches if needed (though this requires MDM-managed permission grants)
 
 
+<br>
+
 ---
-
-
+ 
+## Enhancing User Experience & Multitasking
 
 This section details the features that improve the user-facing experience, particularly on the large-screen devices common in enterprise deployments. These changes help create a more intuitive and productive user environment.
 
@@ -450,8 +452,11 @@ appreciate the content is now hidden behind the bars
 - Test on Zebra tablets in split-screen mode with your most common app-pairing scenarios
 
 
-----------------------------------------------------
+<br>
 
+---
+
+## Optimizing Performance & Background Behavior
 
 
 <a id="foreground-service-restrictions-at-boot"></a>
@@ -558,9 +563,13 @@ By using the right tool for the job, you can ensure your heavy processing tasks 
 - Monitor ActivityManager.isBackgroundRestricted() and warn users/IT admins if the app is being restricted
 - Configure Zebra's battery optimization settings via MX to whitelist your enterprise apps
 
------------------------------------------
+<br>
 
-<a id="testing-actions"></a>
+---
+
+## Testing Strategy and Migration Timeline
+
+
 ### Testing Strategy
 
 | Test Area | What to Test | Benefits for the Enterprise |
