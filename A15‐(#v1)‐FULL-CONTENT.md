@@ -615,6 +615,25 @@ By using the right tool for the job, you can ensure your heavy processing tasks 
 
 The transition to Android 15 offers developers a valuable opportunity to enhance the quality and performance of their enterprise applications. By aligning with the latest platform standards, we can deliver more robust, secure, and efficient solutions. To support this process, **we made an Android Migration Guide Pack generally available**. This developer pack is designed to streamline the adoption of these beneficial changes by providing context-aware guidance for AI coding tools. As an open migration framework, it is a community-driven project that is continuously evolving. We encourage developers to contribute their expertise, helping to ensure the framework remains a relevant and powerful resource for adapting to the latest platform advancements and for focusing on leveraging these updates to deliver superior application performance.
 
+#### What's included
+
+<img width="855" height="398" alt="image" src="https://github.com/user-attachments/assets/ca641944-7bd4-4ea8-a540-fc8eb8faccab" />
+
+
+#### Supported AI Platforms
+
+<img width="665" height="581" alt="image" src="https://github.com/user-attachments/assets/35f42dd0-43c0-44a9-8368-a4ece04890fa" />
+
+#### Put it to the test!
+
+Here is an example of how Claude Code performed the script on Android Studio
+
+<img width="623" height="214" alt="image" src="https://github.com/user-attachments/assets/d3a923d3-804e-47a5-b3e9-7b5b95a2ba7a" />
+
+
+Why not getting the leading edge AI tool help your migration! [Follow this link](https://github.com/cbolen/Android-Migration-Guide-Pack?tab=readme-ov-file#zebra-android-migration--ai-developer-pack) to get your AI-assisted migration done.
+
+
 <br>
 
 ---
