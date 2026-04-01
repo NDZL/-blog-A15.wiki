@@ -14,24 +14,24 @@ This release is all about creating a more secure and stable ecosystem. In this d
 *   [Private Space](#private-space)
 *   [Safer Intents](#hardening-your-app-s-communication-a-guide-to-safer-intents-in-android-15)
 *   [Background Launch protection](#protecting-your-app-s-foreground-background-launch-restrictions-in-android-15)
-*   [Phasing out legacy TLS](#-hardening-network-security-retiring-legacy-tls-)
-*   [App/Screen Recording Detection](#-app-screen-recording-detection-)
+*   [Phasing out legacy TLS](#hardening-network-security-retiring-legacy-tls)
+*   [App/Screen Recording Detection](#app-screen-recording-detection)
 *   [Credential Manager with Integrated Biometrics](#key-improvements-in-android-15-credential-manager)
-*   [Enhanced Intent Security](#-precision-deep-linking-enhanced-intent-resolution-)
+*   [Enhanced Intent Security](#precision-deep-linking-enhanced-intent-resolution)
 
 
 ## Enhancing User Experience & Multitasking
 
-*   [Partial Screen Sharing](#-focused-collaboration-partial-screen-sharing-)
-*   [Large Screen Multitasking](#-empowering-productivity-advanced-large-screen-multitasking-)
-*   [Edge-to-Edge UI Changes](#-mandatory-edge-to-edge-ui-updating-your-app-s-chrome-)
+*   [Partial Screen Sharing](#focused-collaboration-partial-screen-sharing)
+*   [Large Screen Multitasking](#empowering-productivity-advanced-large-screen-multitasking)
+*   [Edge-to-Edge UI Changes](#mandatory-edge-to-edge-ui-updating-your-app-s-chrome)
 
 
 ## Optimizing Performance & Background Behavior
 
-*   [Foreground Service Restrictions at Boot](#-guaranteeing-zero-downtime-smarter-boot-and-background-behaviors-)
+*   [Foreground Service Restrictions at Boot](#guaranteeing-zero-downtime-smarter-boot-and-background-behaviors)
 *   [Direct Boot](#direct-boot-in-android-15)
-*   [New `mediaProcessing` Foreground Service](#-efficiently-handling-heavy-lifting-the-mediaprocessing-foreground-service-)
+*   [New `mediaProcessing` Foreground Service](#efficiently-handling-heavy-lifting-the-mediaprocessing-foreground-service)
 
 ## Testing Strategy and Migration Timeline
 * [Suggested Testing Actions](#testing-strategy)
