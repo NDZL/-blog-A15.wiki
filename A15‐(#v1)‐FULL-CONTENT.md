@@ -41,7 +41,7 @@ This release is all about creating a more secure and stable ecosystem. In this d
 
 <img width="107" height="67" alt="image" src="https://github.com/user-attachments/assets/64647d59-89e5-4514-a675-dbb93c04d79f" />
 
-### The Big Reveal / Accelerate Your Android 15 Strategy With The Power Of AI
+### The Big Reveal ➡ Accelerate Your Android 15 Strategy With The Power Of AI
 
 * [Announcing the Android Migration Framework]()
 
