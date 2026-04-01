@@ -37,11 +37,12 @@ This release is all about creating a more secure and stable ecosystem. In this d
 * [Suggested Testing Actions](#testing-strategy)
 * [Suggested Migration Actions](#-recommended-migration-timeline-)
 
+<br>
+
 <img width="107" height="67" alt="image" src="https://github.com/user-attachments/assets/64647d59-89e5-4514-a675-dbb93c04d79f" />
+### The Big Reveal: Accelerate Your Android 15 Strategy!
 
-### The Big Reveal. Accelerate Your Android 15 Strategy!
-
-* [Announcing the Android Migration Framework!]()
+* [Announcing the Android Migration Framework]()
 
 
 ----------------------------------
