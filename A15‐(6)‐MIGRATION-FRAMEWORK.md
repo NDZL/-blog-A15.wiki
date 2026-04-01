@@ -1,4 +1,4 @@
-### Announcing the Android Migration Framework
+## Announcing the Android Migration Framework
 
 The transition to Android 15 offers developers a valuable opportunity to enhance the quality and performance of their enterprise applications. By aligning with the latest platform standards, we can deliver more robust, secure, and efficient solutions. To support this process, **we made an Android Migration Guide Pack generally available**. This developer pack is designed to streamline the adoption of these beneficial changes by providing context-aware guidance for AI coding tools. As an open migration framework, it is a community-driven project that is continuously evolving. We encourage developers to contribute their expertise, helping to ensure the framework remains a relevant and powerful resource for adapting to the latest platform advancements and for focusing on leveraging these updates to deliver superior application performance.
 
