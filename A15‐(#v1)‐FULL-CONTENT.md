@@ -631,7 +631,7 @@ Here is an example of how Claude Code performed the script on Android Studio
 <img width="623" height="214" alt="image" src="https://github.com/user-attachments/assets/d3a923d3-804e-47a5-b3e9-7b5b95a2ba7a" />
 
 
-Why not getting the leading edge AI tool help your migration! [Follow this link](https://github.com/cbolen/Android-Migration-Guide-Pack?tab=readme-ov-file#zebra-android-migration--ai-developer-pack) to get your AI-assisted migration done.
+Why not get the leading-edge AI tool to help your migration! [Follow this link](https://github.com/cbolen/Android-Migration-Guide-Pack?tab=readme-ov-file#zebra-android-migration--ai-developer-pack) to get your AI-assisted migration done.
 
 
 <br>
