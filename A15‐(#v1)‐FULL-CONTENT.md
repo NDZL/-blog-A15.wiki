@@ -466,6 +466,7 @@ appreciate the content is now hidden behind the bars
 
 ---
 
+<br>
 
 ## Optimizing Performance & Background Behavior
 
@@ -578,6 +579,8 @@ By using the right tool for the job, you can ensure your heavy processing tasks 
 
 ---
 
+<br>
+
 ## Testing Strategy and Migration Timeline
 
 
@@ -601,7 +604,11 @@ By using the right tool for the job, you can ensure your heavy processing tasks 
 3. **Medium-term (Leverage new capabilities)**: Adopt screen recording detection for compliance, implement ApplicationStartInfo telemetry, optimize battery with new JobScheduler capabilities
 4. **Ongoing**: Test every Zebra BSP update for behavioral changes, maintain CI/CD testing on Android 15 device targets
 
+<br>
+
 ---
+
+<br>
 
 
 ## Announcing the Android Migration Framework
