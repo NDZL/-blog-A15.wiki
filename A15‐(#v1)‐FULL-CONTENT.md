@@ -9,7 +9,7 @@ This release is all about creating a more secure and stable ecosystem. In this d
 *   [Minimum Target SDK Version Enforcement](#bolstering-enterprise-security-target-sdk-version-bumped-to-24)
 *   [16 KB Page Size Support](#future-proof-your-app-unlocking-performance-with-the-16-kb-page-size-mandate)
 
-### Next-Generation Security & Privacy Controls
+## Next-Generation Security & Privacy Controls
 
 *   [Private Space](#private-space)
 *   [Safer Intents](#hardening-your-app-s-communication-a-guide-to-safer-intents-in-android-15)
@@ -20,20 +20,20 @@ This release is all about creating a more secure and stable ecosystem. In this d
 *   [Enhanced Intent Security](#-precision-deep-linking-enhanced-intent-resolution-)
 
 
-### Enhancing User Experience & Multitasking
+## Enhancing User Experience & Multitasking
 
 *   [Partial Screen Sharing](#-focused-collaboration-partial-screen-sharing-)
 *   [Large Screen Multitasking](#-empowering-productivity-advanced-large-screen-multitasking-)
 *   [Edge-to-Edge UI Changes](#-mandatory-edge-to-edge-ui-updating-your-app-s-chrome-)
 
 
-### Optimizing Performance & Background Behavior
+## Optimizing Performance & Background Behavior
 
 *   [Foreground Service Restrictions at Boot](#-guaranteeing-zero-downtime-smarter-boot-and-background-behaviors-)
 *   [Direct Boot](#direct-boot-in-android-15)
 *   [New `mediaProcessing` Foreground Service](#-efficiently-handling-heavy-lifting-the-mediaprocessing-foreground-service-)
 
-### Testing Strategy and Migration Timeline
+## Testing Strategy and Migration Timeline
 * [Suggested Testing Actions](#testing-strategy)
 * [Suggested Migration Actions](#-recommended-migration-timeline-)
 
@@ -41,7 +41,7 @@ This release is all about creating a more secure and stable ecosystem. In this d
 
 <img width="107" height="67" alt="image" src="https://github.com/user-attachments/assets/64647d59-89e5-4514-a675-dbb93c04d79f" />
 
-### The Big Reveal ➡ Accelerate Your Android 15 Strategy With The Power Of AI
+## The Big Reveal ➡ Accelerate Your Android 15 Strategy With The Power Of AI
 
 * [Announcing the Android Migration Framework](#-Announcing-the-Android-Migration-Framework-)
 
