@@ -35,7 +35,7 @@ This release is all about creating a more secure and stable ecosystem. In this d
 
 ## Testing Strategy and Migration Timeline
 * [Suggested Testing Actions](#testing-strategy)
-* [Suggested Migration Actions](#-recommended-migration-timeline-)
+* [Suggested Migration Actions](#suggested-migration-timeline)
 
 <br>
 
@@ -258,7 +258,7 @@ Previously, an app with any visible UI element — such as a system alert window
 <br>
 
 <a id="legacy-tls"></a>
-### **Hardening Network Security: Retiring Legacy TLS**
+### Hardening Network Security: Retiring Legacy TLS
 
 Android 15 is raising the bar for network security by restricting the use of outdated TLS 1.0 and 1.1 protocols. While these versions have been deprecated for years, apps targeting Android 15 will now be disallowed from using them for network connections.
 
@@ -276,7 +276,7 @@ Differently, for `www.anthropic.com:443` TLS v1.3 is also supported.
 <br>
 
 <a id="app-recording-detection"></a>
-### **App/Screen Recording Detection**
+### App/Screen Recording Detection
 
 This is a significant feature for **compliance-sensitive enterprise apps**:
 - **Financial services apps** displaying account balances or trading screens (e.g. US SOX and SEC compliance)
@@ -332,17 +332,17 @@ Refer to [this developers' page](https://developer.android.com/identity/sign-in/
 <br>
 
 <a id="enhanced-intent-security"></a>
-### **Precision Deep Linking: Enhanced Intent Resolution**
+### Precision Deep Linking: Enhanced Intent Resolution
 
 Deep linking is a core component of modern enterprise workflows, but until now, `IntentFilters` were relatively blunt instruments. Android 15 introduces **`UriRelativeFilterGroup`**, a sophisticated way to define granular matching rules for your application’s entry points, significantly improving device reliability.
 
-#### **Granular Control: Queries and Fragments**
+#### Granular Control: Queries and Fragments
 For developers, this means much higher precision. You can now filter intents based on **URL query parameters** and **fragments**. This ensures that complex enterprise URLs—which often contain regional data, session flags, or specific deep-link targets—are handled with surgical accuracy.
 
-#### **The Power of Exclusion**
+#### The Power of Exclusion
 Perhaps the most impactful addition for enterprise stability is the ability to define **blocking or exclusion rules** using the `android:allow="false"` attribute. This allows you to explicitly prevent your app from launching for specific URL patterns, reducing "intent noise" and preventing unintended app behavior that could lead to crashes or security gaps.
 
-#### **Implementation in AndroidManifest**
+#### Implementation in AndroidManifest
 These rules are defined directly in your manifest, allowing for clear, declarative configuration of your app's entry points. Refer to [this documentation link](https://developer.android.com/about/versions/15/features#expanded-intentfilter) to see an example of the Manifest syntax.
 
 By ensuring your app only responds to exactly the right triggers, you minimize user friction and bolster the overall reliability of your enterprise solutions.
@@ -373,14 +373,14 @@ This section details the features that improve the user-facing experience, parti
 
 
 <a id="partial-screen-sharing"></a>
-### **Focused Collaboration: Partial Screen Sharing**
+### Focused Collaboration: Partial Screen Sharing
 
 Screen sharing is essential for remote IT support, training, and client presentations. However, sharing an entire device screen is a massive privacy liability in a corporate setting. Android 15 addresses this by standardizing **Partial Screen Sharing** (a feature first introduced in Android 14 QPR2), allowing users to share or record just a single app window.
 
-#### **Zero-Leak Presentations & Support**
+#### Zero-Leak Presentations & Support
 By restricting the capture to a specific app, the OS automatically excludes the status bar, navigation bar, and—most importantly—incoming notifications. This means there is zero risk of accidentally exposing a sensitive email, internal chat, or background app during a presentation. It also boosts productivity, allowing a user to safely multitask on their device while the audience only sees the intended application.
 
-#### **Out-of-the-Box Support & Developer Control**
+#### Out-of-the-Box Support & Developer Control
 The best part for developers is that if your app already utilizes the standard `MediaProjection` APIs, partial screen sharing works automatically. However, to deliver a truly polished enterprise experience, Android provides powerful callbacks to handle dynamic window states:
 
 *   `onCapturedContentResize()`: If the user resizes the shared app (for example, entering split-screen mode), this callback allows your host app to dynamically adjust the output projection to match.
@@ -392,14 +392,14 @@ By leveraging these callbacks, you can ensure your collaboration and support too
 
 
 <a id="large-screen-multitasking"></a>
-### **Empowering Productivity: Advanced Large Screen Multitasking**
+### Empowering Productivity: Advanced Large Screen Multitasking
 
 Tablets and large-screen devices are the workhorses of the modern enterprise. Whether deployed in field service, retail point-of-sale, or warehouse management, users rely on them for complex, data-heavy tasks. Android 15 supercharges this productivity by introducing powerful new multitasking capabilities that transform how users interact with their workspaces.
 
-#### **New Tools for Complex Workflows**
+#### New Tools for Complex Workflows
 Android 15 gives users unprecedented, PC-like control over their devices. The taskbar can now be pinned permanently to the screen, enabling lightning-fast app switching without breaking focus. Even more impactful for enterprise workflows, users can now save their favorite split-screen app combinations. Imagine a technician launching a diagnostic application alongside a digital service manual with a single tap—this is a massive win for efficiency. 
 
-#### **The Developer Mandate: True Adaptability**
+#### The Developer Mandate: True Adaptability
 These user-facing features come with a clear mandate for developers: your apps **must** be truly adaptive. 
 
 With users actively splitting screens, pinning taskbars, and resizing windows, rigid, single-orientation layouts will immediately break the user experience and hinder productivity. If your UI doesn't seamlessly transition between full-screen, split-screen, and windowed modes, it will frustrate your users.
@@ -410,16 +410,16 @@ To thrive in the Android 15 ecosystem, enterprise developers need to fully embra
 
 
 <a id="edge-to-edge-ui-changes"></a>
-### **Mandatory Edge-to-Edge UI: Updating Your App's Chrome**
+### Mandatory Edge-to-Edge UI: Updating Your App's Chrome
 
 In Android 15, edge-to-edge layouts are no longer optional—they are enforced by default for apps targeting API 35. This means your app will draw underneath the system status bar and navigation bar. While this creates a more immersive experience, it represents a breaking visual change that requires immediate attention to prevent your UI from being obscured.
 
-#### **The Core Changes**
+#### The Core Changes
 *   **System Bars are Transparent:** Both the gesture navigation bar and the status bar are transparent by default. Content will draw behind them unless you explicitly handle Window Insets.
 *   **Deprecated APIs:** Methods like `setNavigationBarColor` and `setStatusBarColor` are deprecated and largely ignored in Android 15. The system dictates the transparency.
 *   **Display Cutouts:** Non-floating windows are forced into `LAYOUT_IN_DISPLAY_CUTOUT_MODE_ALWAYS`, removing the black bars around camera cutouts.
 
-#### **Impact on Existing Apps**
+#### Impact on Existing Apps
 
 **If you are already edge-to-edge:**
 You are mostly safe. However, verify your splash screens. If you use `NEVER` for display cutouts, your app might crash on launch. Update your core splashscreen dependency or adjust your window attributes.
@@ -472,11 +472,11 @@ appreciate the content is now hidden behind the bars
 
 
 <a id="foreground-service-restrictions-at-boot"></a>
-### **Guaranteeing Zero Downtime: Smarter Boot and Background Behaviors**
+### Guaranteeing Zero Downtime: Smarter Boot and Background Behaviors
 
 For frontline workers, device reliability is non-negotiable. A device must boot quickly, perform predictably, and maintain battery life throughout an entire shift. Android 15 introduces smarter restrictions on Foreground Services (FGS) to eliminate performance bottlenecks and ensure this "zero downtime" experience.
 
-#### **Eliminating "Boot Storms"**
+#### Eliminating "Boot Storms"
 Historically, multiple apps attempting to launch heavy services immediately after a reboot could cause device slowdowns and battery spikes. To protect system stability, Android 15 prevents BOOT_COMPLETED receivers from launching several resource-intensive FGS types, including (but not limited to) dataSync, camera, mediaPlayback, mediaProcessing, location, microphone, phoneCall, and connectedDevice. 
 
 Attempting this will now trigger a `ForegroundServiceStartNotAllowedException`. This change is a massive win for enterprise device health, reserving critical CPU resources for immediate, user-facing tasks upon boot. Developers are encouraged to use `WorkManager` to intelligently schedule non-urgent background tasks.
@@ -529,10 +529,10 @@ Here is a logcat sample from the service started at boot with the locked device.
 
 Feel free to run my code and discover what happens once you unlock the device!
   
-#### **Tying Resources to User Awareness**
+#### Tying Resources to User Awareness
 Android 15 also tackles hidden battery drain by narrowing background start exemptions. Previously, simply holding the `SYSTEM_ALERT_WINDOW` permission allowed an app to launch an FGS from the background. Now, your app must possess the permission *and* have an actively visible `TYPE_APPLICATION_OVERLAY` window. By linking heavy background processes to explicit user visibility, Android ensures that device performance remains predictable and battery life is preserved.
 
-#### **Proactive Testing for Enterprise Reliability**
+#### Proactive Testing for Enterprise Reliability
 You can validate your app's behavior on Android 15 today using these ADB compatibility flags:
 *   `adb shell am compat enable FGS_BOOT_COMPLETED_RESTRICTIONS <package-name>`
 *   `adb shell am compat enable FGS_SAW_RESTRICTIONS <package-name>`
@@ -542,14 +542,14 @@ Embracing these changes isn't just about compliance; it's about engineering a hi
 ---
 
 <a id="new-mediaprocessing-fgs"></a>
-### **Efficiently Handling Heavy Lifting: The `mediaProcessing` Foreground Service**
+### Efficiently Handling Heavy Lifting: The `mediaProcessing` Foreground Service
 
 Enterprise applications often need to perform resource-intensive operations on large files, such as transcoding a training video or converting a large dataset. Performing this work efficiently without draining the battery is critical for device stability. Android 15 introduces the new **`mediaProcessing`** foreground service (FGS) type, a specialized tool designed specifically for these long-running tasks.
 
-#### **A Dedicated Tool for a Specific Job**
+#### A Dedicated Tool for a Specific Job
 The `mediaProcessing` FGS gives the Android system better visibility into your app's workload, allowing it to manage resources more intelligently. This is your go-to solution for operations that need to continue even when the user navigates away from your app.
 
-#### **Understanding the Rules**
+#### Understanding the Rules
 To ensure fair resource usage, this new FGS comes with clear boundaries:
 *   **6-Hour Time Limit:** Your app’s `mediaProcessing` services have a cumulative runtime of 6 hours within any 24-hour period.
 *   **User Interaction Resets the Clock:** Critically, if a user brings your app to the foreground, this 6-hour timer is completely reset, giving you a fresh window for background work.
@@ -557,7 +557,7 @@ To ensure fair resource usage, this new FGS comes with clear boundaries:
 
 For tasks that are deferrable and don't require immediate execution, `WorkManager` remains the recommended API.
 
-#### **Proactive Testing**
+#### Proactive Testing
 You can test this behavior today, even if your app doesn't target Android 15. Use the following ADB command to enable the timeouts on a test device and ensure your app handles them correctly: refer to this dedicated page from the [Android documentation](https://developer.android.com/develop/background-work/services/fgs/timeout) to learn how timeouts work.
 
 By using the right tool for the job, you can ensure your heavy processing tasks are completed reliably without compromising the overall performance and battery life of the enterprise device.
@@ -584,7 +584,7 @@ By using the right tool for the job, you can ensure your heavy processing tasks 
 ## Testing Strategy and Migration Timeline
 
 
-### Testing Strategy
+### Suggested Testing Strategy
 
 | Test Area | What to Test | Benefits for the Enterprise |
 |-----------|-------------|--------------------------|
@@ -597,7 +597,7 @@ By using the right tool for the job, you can ensure your heavy processing tasks 
 | Multi-window | Split-screen on tablets, foldables | Apps UI renders perfectly on tablets like ET401 series or on Workstation Connect |
 
 <a id="migration-actions"></a>
-### **Recommended Migration Timeline**
+### Suggested Migration Timeline
 
 1. **Immediate (Pre-device-refresh)**: Fix 16KB page alignment in native libraries, audit foreground service types, fix `onBackPressed()` deprecation
 2. **Short-term (Before targeting SDK 35)**: Implement edge-to-edge, migrate background activity launches, update notification strategy
