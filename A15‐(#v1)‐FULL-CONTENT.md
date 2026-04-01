@@ -43,7 +43,7 @@ This release is all about creating a more secure and stable ecosystem. In this d
 
 ## The Big Reveal ➡ Accelerate Your Android 15 Strategy With The Power Of AI
 
-* [Announcing the Android Migration Framework](#-Announcing-the-Android-Migration-Framework-)
+* [Announcing the Android Migration Framework](#-announcing-the-android-migration-framework-)
 
 <br>
 
