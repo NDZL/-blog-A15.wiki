@@ -34,7 +34,7 @@ This release is all about creating a more secure and stable ecosystem. In this d
 *   [New `mediaProcessing` Foreground Service](#efficiently-handling-heavy-lifting-the-mediaprocessing-foreground-service)
 
 ## Testing Strategy and Migration Timeline
-* [Suggested Testing Actions](#testing-strategy)
+* [Suggested Testing Actions](#suggested-testing-strategy)
 * [Suggested Migration Actions](#suggested-migration-timeline)
 
 <br>
