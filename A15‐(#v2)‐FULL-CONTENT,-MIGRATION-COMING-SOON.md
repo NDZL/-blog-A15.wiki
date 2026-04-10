@@ -43,7 +43,7 @@ This release is all about creating a more secure and stable ecosystem. In this d
 
 ## The Big Reveal ➡ Accelerate Your Android 15 Strategy With The Power Of AI
 
-* [Announcing the Android Migration Framework](#announcing-the-android-migration-framework)
+* [Get Ready for the Android Migration Framework](#get-ready-for-the-android-migration-framework)
 
 <br>
 
@@ -617,19 +617,23 @@ Here is a revised version of your blog post paragraph. It shifts the focus from 
 
 ---
 
-### Announcing the Android Migration Framework
+Of course, Nik. Here’s a more concise version of those sections, focusing on a quick list of what's included and which platforms are supported.
+
+---
+
+### Get Ready for the Android Migration Framework
 
 The transition to Android 15 offers developers a valuable opportunity to enhance the quality and performance of their enterprise applications. By aligning with the latest platform standards, we can deliver more robust, secure, and efficient solutions that ensure device reliability and zero downtime.
 
 To support this process, **we are excited to announce that an Android Migration Guide Pack will be available soon**. This developer pack is designed to streamline the adoption of these beneficial changes by providing context-aware guidance for AI coding tools. As an open migration framework, it is a community-driven project that is continuously evolving. We encourage developers to contribute their expertise, helping to ensure the framework remains a relevant and powerful resource for adapting to the latest platform advancements and for focusing on leveraging these updates to deliver superior application performance.
 
-#### What's included
+#### What Will Be Included
 
-<img width="855" height="398" alt="image" src="https://github.com/user-attachments/assets/ca641944-7bd4-4ea8-a540-fc8eb8faccab" />
+The developer pack will provide a set of migration tasks, AI-specific prompts, and execution scripts to guide you through the process.
 
-#### Supported AI Platforms
+#### Targeted AI Platforms
 
-<img width="665" height="581" alt="image" src="https://github.com/user-attachments/assets/35f42dd0-43c0-44a9-8368-a4ece04890fa" />
+Our framework is designed to work with leading AI coding assistants, including Google Gemini, Anthropic Claude, GitHub Copilot, and OpenAI ChatGPT.
 
 #### Put it to the test!
 
@@ -638,11 +642,6 @@ Here is an example of how Claude Code performed the script on Android Studio
 <img width="623" height="214" alt="image" src="https://github.com/user-attachments/assets/d3a923d3-804e-47a5-b3e9-7b5b95a2ba7a" />
 
 Stay tuned for the official release and get ready to accelerate your migration with the power of AI!
-
----
-
-How does this revised version look? We can certainly tweak it further if you have any other ideas
-<br>
 
 ---
 
