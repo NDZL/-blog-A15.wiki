@@ -645,6 +645,8 @@ Stay tuned for the official release and get ready to accelerate your migration w
 
 ---
 
+<small>v2</small>
+
 <br>
 
 ### Thanks for reading through this, and ```Happy Coding!```
