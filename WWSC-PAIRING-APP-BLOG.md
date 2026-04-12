@@ -162,8 +162,13 @@ whether to display the gear icon, you directly manage how users access and modif
 ensuring these actions align with your organization’s security policies and operational guidelines.
 
 Allowed values are
-- Show - users have the ability to use the Gear Icon setting
-- Hide - users' visibility of the Gear Icon setting is restricted
+- 1 = Show - users have the ability to use the Gear Icon setting
+- 0 = Hide - users' visibility of the Gear Icon setting is restricted
+
+This is how the main UI screen appears when the Gear Icon is disabled
+
+<img width="589" height="477" alt="image" src="https://github.com/user-attachments/assets/b4e0a6b2-da83-40e2-8cee-22160ca7b624" />
+
 
 #### Reduced Settings
 
@@ -172,9 +177,9 @@ permitted to change. The Reduced Settings feature allows you to tailor user acce
 ensuring compliance with organizational policies while providing users with the necessary flexibility.
 
 Allowed configurations for this feature include
-- Disable All: all settings inside the Gear Icon menu are _read only_
-- Control All: any settings available for configuration by an end user
-- Control Slider only: only the BT proximity range is selectable
+- 0 = Disable All: all settings inside the Gear Icon menu are _read only_
+- 1 = Control All: any settings available for configuration by an end user
+- 2 = Control Slider only: only the BT proximity range is selectable
 
 Here is a screenshot from a menu where the 'Control Slider only' was set
 
