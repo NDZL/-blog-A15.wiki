@@ -167,10 +167,14 @@ Allowed values are
 
 This is how the main UI screen appears when the Gear Icon is disabled
 
-<img width="223" height="89" alt="image" src="https://github.com/user-attachments/assets/96679a3c-fe8f-4a98-9e9c-166b31ed0941" />
+```
+    {
+      "key": "settingsIcon",
+      "valueString": "0"
+    }
+```
 
-
-<img width="589" height="477" alt="image" src="https://github.com/user-attachments/assets/b4e0a6b2-da83-40e2-8cee-22160ca7b624" />
+<img width="295" height="240" alt="image" src="https://github.com/user-attachments/assets/b4e0a6b2-da83-40e2-8cee-22160ca7b624" />
 
 
 #### Reduced Settings
