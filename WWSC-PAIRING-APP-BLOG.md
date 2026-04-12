@@ -203,6 +203,63 @@ Appreciate how the Auto Disconnect and Auto Connect Settings hold specific value
 
 On the converse, the Proximity Distance slider is fully enabled and can be changed by an end user.
 
+---
+
+## Configuration JSON Full reference
+
+For your convenience, I'm giving you the full list of JSON Settings that can be applied with the methods explained above.
+
+A complete documentation of such parameters can be found [in this document](https://www.zebra.com/content/dam/support-dam/en/documentation/unrestricted/guide/software/wwc-ag-en.pdf)
+
+```
+{
+"kind": "androidenterprise#managedConfiguration",
+"productId": "com.zebra.oemconfig.common",
+"managedProperty": [
+{
+"key": "tapConnect",
+"valueString": "1"
+}
+,
+{
+"key": "scanConnect",
+"valueString": "1"
+}
+,
+{
+"key": "showAvailDevices",
+"valueString": "1"
+}
+,
+{
+"key": "settingsIcon",
+"valueString": "1"
+}
+,
+{
+"key": "proximityConnection",
+"valueString": "1"
+}
+,
+{
+"key": "autoDisconnect",
+"valueString": "1"
+}
+,
+{
+"key": "autoConnect",
+"valueString": "1"
+}
+,
+{
+"key": "proximityConnectionRange",
+"valueString": "4"
+}
+]
+}
+
+```
+
 
 ---
 
