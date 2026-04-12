@@ -150,6 +150,34 @@ Here is how the Pairing App UI elements match the JSON items
 
 <img width="1002" height="756" alt="image" src="https://github.com/user-attachments/assets/c681688a-9021-4747-87ce-6bc24c706472" />
 
+### Special restrictions
+
+Administrators also have the ability to limit the end user action on the UI by enabling the _Reduced Settings_ interface and preventing the Gear Icon to being accessible. The following lines provide additional information about such features.
+
+
+### The Gear Icon
+
+Administrators control user access to app settings by configuring the gear icon's visibility. By deciding
+whether to display the gear icon, you directly manage how users access and modify application settings,
+ensuring these actions align with your organization’s security policies and operational guidelines.
+
+#### Reduced Settings
+
+Administrators can manage device configurations by choosing which preference settings users are
+permitted to change. The Reduced Settings feature allows you to tailor user access to specific settings,
+ensuring compliance with organizational policies while providing users with the necessary flexibility.
+
+Allowed configurations for this feature include
+- Disable All: all settings inside the Gear Icon menu are _read only_
+- Control All: any settings available for configuration by an end user
+- Control Slider only: only the BT proximity range is selectable
+
+Here is a screenshot from a menu where the 'Control Slider only' was set
+
+
+
+
+---
 
 ## Integration Tips
 
