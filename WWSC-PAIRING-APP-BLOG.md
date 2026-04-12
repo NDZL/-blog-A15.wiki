@@ -29,6 +29,8 @@ Through the APIs you can set a specific configuration; however, your app cannot 
 
 This Android library module wraps pairing logic into reusable components. It's structured as a standard Gradle module with Kotlin/Java code, assets for config files, and minimal dependencies. The APIs focus on two main approaches: AIDL-based service binding and Secure Storage Manager (SSM) for file transfers.
 
+---
+
 ### 1. AIDL-Based Configuration API (PairingAppAIDLActivity)
 
 For direct service interaction, use the AIDL (Android Interface Definition Language) approach. This binds to Zebra's Value Add (ZVA) service, loads JSON configs from assets, and applies them.
@@ -78,6 +80,8 @@ At that point the AIDL method `processZVARequest` can be invoked passing the con
 
 This is ideal for runtime config without file system access.
 
+---
+
 ### 2. SSM-Based Secure File Transfer API (PairingAppSSMActivity)
 
 For secure, file-based config, leverage Zebra's Secure Storage Manager (SSM). This copies JSON files to external storage and pushes them securely to Wireless Workstation Connect Pairing app.
@@ -109,6 +113,8 @@ contentResolver.insert(Uri.parse("content://com.zebra.securestoragemanager.secur
 - Secure sharing between apps.
 
 Perfect for MDM (Mobile Device Management) scenarios.
+
+---
 
 ## JSON Configuration Schema
 
