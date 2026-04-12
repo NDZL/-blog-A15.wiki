@@ -155,11 +155,15 @@ Here is how the Pairing App UI elements match the JSON items
 Administrators also have the ability to limit the end user action on the UI by enabling the _Reduced Settings_ interface and preventing the Gear Icon to being accessible. The following lines provide additional information about such features.
 
 
-### The Gear Icon
+#### The Gear Icon
 
 Administrators control user access to app settings by configuring the gear icon's visibility. By deciding
 whether to display the gear icon, you directly manage how users access and modify application settings,
 ensuring these actions align with your organization’s security policies and operational guidelines.
+
+Allowed values are
+- Show - users have the ability to use the Gear Icon setting
+- Hide - users' visibility of the Gear Icon setting is restricted
 
 #### Reduced Settings
 
