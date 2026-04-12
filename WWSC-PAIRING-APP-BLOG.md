@@ -211,7 +211,7 @@ On the converse, the Proximity Distance slider is fully enabled and can be chang
 
 ---
 
-## Configuration JSON Full reference
+## Configuration JSON Full Reference
 
 For your convenience, I'm giving you the full list of JSON Settings that can be applied with the methods explained above.
 
