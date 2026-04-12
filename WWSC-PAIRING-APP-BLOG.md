@@ -190,6 +190,13 @@ Allowed configurations for this feature include
 
 Here is a screenshot from a menu where the 'Control Slider only' was set
 
+```
+    {
+      "key": "proximityConnection",
+      "valueString": "2"
+    }
+```
+
 <img width="253" height="509" alt="image" src="https://github.com/user-attachments/assets/6ac76257-dbd8-4bc1-b21e-b3ca52aec762" />
 
 Appreciate how the Auto Disconnect and Auto Connect Settings hold specific values (set through respective APIs) but are grayed out and not editable by the end user.
